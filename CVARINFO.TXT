@@ -1,0 +1,478 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+server bool dec_clear_decorations = false;
+
+// GORE - CORPSES (DOOM)
+server int Doom_cor_spawns = 0;
+server int Doom_cor_spawn_mode = 0;
+server bool Doom_cor_no_liquid = true;
+
+// GORE - CORPSES (ASHES 2063)
+server int Ashes_cor_spawns = 0;
+server int Ashes_cor_spawn_mode = 0;
+server bool Ashes_cor_no_liquid = true;
+
+// GORE - REMAINS (DOOM)
+server int Doom_rem_spawns = 0;
+server int Doom_rem_spawn_mode = 0;
+server bool Doom_rem_no_liquid = true;
+
+// GORE - REMAINS (RETURN OF THE KING)
+server int RotK_rem_spawns = 0;
+server int RotK_rem_spawn_mode = 0;
+server bool RotK_rem_no_liquid = true;
+
+// GORE - REMAINS (KNEE-DEEP IN ZDOOM)
+server int KDiZDoom_rem_spawns = 0;
+server int KDiZDoom_rem_spawn_mode = 0;
+server bool KDiZDoom_rem_no_liquid = true;
+
+// GORE - PIKES (DOOM)
+server int Doom_pik_spawns = 0;
+server int Doom_pik_spawn_mode = 0;
+server bool Doom_pik_no_liquid = true;
+
+// GORE - PIKES (ASHES 2063)
+server int Ashes_pik_spawns = 0;
+server int Ashes_pik_spawn_mode = 0;
+server bool Ashes_pik_no_liquid = true;
+
+// GORE - HANGING (DOOM)
+server int Doom_hng_spawns = 0;
+server int Doom_hng_spawn_mode = 2;
+server bool Doom_hng_no_liquid = false;
+
+// GORE - HANGING (ASHES 2063)
+server int Ashes_hng_spawns = 0;
+server int Ashes_hng_spawn_mode = 2;
+server bool Ashes_hng_no_liquid = false;
+
+// GORE - BONE PILES (SHADOWCASTER)
+server int SC_bone_spawns = 0;
+server int SC_bone_spawn_mode = 0;
+server bool SC_bone_no_liquid = true;
+
+// GORE - PIKES (ALTGIBDEATHS)
+server int AGD_pik_spawns = 0;
+server int AGD_pik_spawn_mode = 0;
+server bool AGD_pik_no_liquid = true;
+
+// GORE - CORPSES (ROMERO'S DOOM DUMP)
+server int RDD_cor_spawns = 0;
+server int RDD_cor_spawn_mode = 0;
+server bool RDD_cor_no_liquid = true;
+
+// GORE - PIKES (ROMERO'S DOOM DUMP)
+server int RDD_pik_spawns = 0;
+server int RDD_pik_spawn_mode = 0;
+server bool RDD_pik_no_liquid = true;
+
+// GORE - HANGING (ROMERO'S DOOM DUMP)
+server int RDD_hng_spawns = 0;
+server int RDD_hng_spawn_mode = 2;
+server bool RDD_hng_no_liquid = false;
+
+// GORE - HANGING (ITSNATURETODIE)
+server int INTD_hng_spawns = 0;
+server int INTD_hng_spawn_mode = 2;
+server bool INTD_hng_no_liquid = false;
+
+// GORE - PIKES (SKULLTAG)
+server int ST_pik_spawns = 0;
+server int ST_pik_spawn_mode = 0;
+server bool ST_pik_no_liquid = true;
+
+// GORE - REMAINS (WOLFENSTEIN 3D)
+server int W3D_rem_spawns = 0;
+server int W3D_rem_spawn_mode = 0;
+server bool W3D_rem_no_liquid = true;
+
+// GORE - PIKES (WOLFENSTEIN 3D)
+server int W3D_pik_spawns = 0;
+server int W3D_pik_spawn_mode = 0;
+server bool W3D_pik_no_liquid = true;
+
+// GORE - HANGING (HEXEN)
+server int Hexen_hng_spawns = 0;
+server int Hexen_hng_spawn_mode = 2;
+server bool Hexen_hng_no_liquid = false;
+
+// GORE - HANGING (QUAKE)
+server int Quake_hng_spawns = 0;
+server int Quake_hng_spawn_mode = 2;
+server bool Quake_hng_no_liquid = false;
+
+// GORE - PIKES (HELLRAISER)
+server int HR_pik_spawns = 0;
+server int HR_pik_spawn_mode = 0;
+server bool HR_pik_no_liquid = true;
+
+// VEGETATION - GRASS (THE ECONOMY OF THE DEAD)
+server int TEotD_veg_grass_spawns = 0;
+server bool TEotD_veg_grass_enable_scale = false;
+server float TEotD_veg_grass_min_scale = 0.4;
+server float TEotD_veg_grass_max_scale = 0.4;
+server int TEotD_veg_grass_spawn_mode = 1;
+server bool TEotD_veg_grass_no_liquid = true;
+
+// VEGETATION - TREES (THE ECONOMY OF THE DEAD)
+server int TEotD_veg_tree_spawns = 0;
+server bool TEotD_veg_tree_enable_scale = true;
+server float TEotD_veg_tree_min_scale = 0.7;
+server float TEotD_veg_tree_max_scale = 0.7;
+server int TEotD_veg_tree_spawn_mode = 1;
+server bool TEotD_veg_tree_no_liquid = true;
+server bool TEotD_veg_autumn_mode = false;
+
+// VEGETATION - TREES (ASHES 2063)
+server int Ashes_veg_tree_spawns = 0;
+server bool Ashes_veg_tree_enable_scale = true;
+server float Ashes_veg_tree_min_scale = 0.8;
+server float Ashes_veg_tree_max_scale = 0.8;
+server int Ashes_veg_tree_spawn_mode = 1;
+server bool Ashes_veg_tree_no_liquid = true;
+
+// VEGETATION - TREES (AUGER;ZENITH)
+server int AZ_veg_tree_spawns = 0;
+server bool AZ_veg_tree_enable_scale = false;
+server float AZ_veg_tree_min_scale = 0.7;
+server float AZ_veg_tree_max_scale = 1.1;
+server int AZ_veg_tree_spawn_mode = 1;
+server bool AZ_veg_tree_no_liquid = true;
+
+// VEGETATION - DEAD TREES (HEXEN)
+server int Hexen_veg_dtree_spawns = 0;
+server bool Hexen_veg_dtree_enable_scale = false;
+server float Hexen_veg_dtree_min_scale = 0.7;
+server float Hexen_veg_dtree_max_scale = 1.1;
+server int Hexen_veg_dtree_spawn_mode = 1;
+server bool Hexen_veg_dtree_no_liquid = true;
+
+// VEGETATION - SWAMP TREES (HEXEN)
+server int Hexen_veg_stree_spawns = 0;
+server bool Hexen_veg_stree_enable_scale = false;
+server float Hexen_veg_stree_min_scale = 0.7;
+server float Hexen_veg_stree_max_scale = 1.1;
+server int Hexen_veg_stree_spawn_mode = 1;
+server bool Hexen_veg_stree_no_liquid = true;
+
+// VEGETATION - TREES (STRIFE)
+server int Strife_veg_tree_spawns = 0;
+server bool Strife_veg_tree_enable_scale = false;
+server float Strife_veg_tree_min_scale = 0.7;
+server float Strife_veg_tree_max_scale = 1.1;
+server int Strife_veg_tree_spawn_mode = 1;
+server bool Strife_veg_tree_no_liquid = true;
+
+// VEGETATION - AUTUMN TREES (HEXEN 64)
+server int Hexen64_veg_atree_spawns = 0;
+server bool Hexen64_veg_atree_enable_scale = false;
+server float Hexen64_veg_atree_min_scale = 0.7;
+server float Hexen64_veg_atree_max_scale = 1.1;
+server int Hexen64_veg_atree_spawn_mode = 1;
+server bool Hexen64_veg_atree_no_liquid = true;
+
+// VEGETATION - TREES (NECRODOME)
+server int ND_veg_tree_spawns = 0;
+server bool ND_veg_tree_enable_scale = false;
+server float ND_veg_tree_min_scale = 0.7;
+server float ND_veg_tree_max_scale = 1.1;
+server int ND_veg_tree_spawn_mode = 1;
+server bool ND_veg_tree_no_liquid = true;
+
+// VEGETATION - SNOWY TREES (NECRODOME)
+server int ND_veg_stree_spawns = 0;
+server bool ND_veg_stree_enable_scale = false;
+server float ND_veg_stree_min_scale = 0.7;
+server float ND_veg_stree_max_scale = 1.1;
+server int ND_veg_stree_spawn_mode = 1;
+server bool ND_veg_stree_no_liquid = true;
+
+// VEGETATION - SNOWY TREES (DAGGERFALL)
+server int DF_veg_stree_spawns = 0;
+server bool DF_veg_stree_enable_scale = false;
+server float DF_veg_stree_min_scale = 0.7;
+server float DF_veg_stree_max_scale = 1.1;
+server int DF_veg_stree_spawn_mode = 1;
+server bool DF_veg_stree_no_liquid = true;
+
+// VEGETATION - BUSHES (STRIFE)
+server int Strife_veg_bush_spawns = 0;
+server bool Strife_veg_bush_enable_scale = false;
+server float Strife_veg_bush_min_scale = 0.6;
+server float Strife_veg_bush_max_scale = 1.0;
+server int Strife_veg_bush_spawn_mode = 1;
+server bool Strife_veg_bush_no_liquid = true;
+
+// VEGETATION - BUSHES (OSJC)
+server int OSJC_veg_bush_spawns = 0;
+server bool OSJC_veg_bush_enable_scale = false;
+server float OSJC_veg_bush_min_scale = 0.6;
+server float OSJC_veg_bush_max_scale = 1.0;
+server int OSJC_veg_bush_spawn_mode = 1;
+server bool OSJC_veg_bush_no_liquid = true;
+
+// VEGETATION - BUSHES (NECRODOME)
+server int ND_veg_bush_spawns = 0;
+server bool ND_veg_bush_enable_scale = false;
+server float ND_veg_bush_min_scale = 0.6;
+server float ND_veg_bush_max_scale = 1.0;
+server int ND_veg_bush_spawn_mode = 1;
+server bool ND_veg_bush_no_liquid = true;
+
+// VEGETATION - PALMS (NECRODOME)
+server int ND_veg_palm_spawns = 0;
+server bool ND_veg_palm_enable_scale = false;
+server float ND_veg_palm_min_scale = 0.7;
+server float ND_veg_palm_max_scale = 1.1;
+server int ND_veg_palm_spawn_mode = 1;
+server bool ND_veg_palm_no_liquid = true;
+
+// VEGETATION - HELL TREES (BLOAX)
+server int Bloax_veg_htree_spawns = 0;
+server bool Bloax_veg_htree_enable_scale = false;
+server float Bloax_veg_htree_min_scale = 0.7;
+server float Bloax_veg_htree_max_scale = 1.1;
+server int Bloax_veg_htree_spawn_mode = 1;
+server bool Bloax_veg_htree_no_liquid = true;
+
+// VEGETATION - FLESH TREES (BLOAX)
+server int Bloax_veg_ftree_spawns = 0;
+server bool Bloax_veg_ftree_enable_scale = false;
+server float Bloax_veg_ftree_min_scale = 0.7;
+server float Bloax_veg_ftree_max_scale = 1.1;
+server int Bloax_veg_ftree_spawn_mode = 1;
+server bool Bloax_veg_ftree_no_liquid = true;
+
+// VEGETATION (SNUFFED)
+server int Snuffed_veg_grass_spawns = 0;
+server bool Snuffed_veg_grass_enable_scale = true;
+server float Snuffed_veg_grass_min_scale = 0.1;
+server float Snuffed_veg_grass_max_scale = 0.3;
+server int Snuffed_veg_grass_spawn_mode = 1;
+server bool Snuffed_veg_grass_no_liquid = true;
+
+server int Snuffed_veg_bush_spawns = 0;
+server bool Snuffed_veg_bush_enable_scale = true;
+server float Snuffed_veg_bush_min_scale = 0.3;
+server float Snuffed_veg_bush_max_scale = 0.5;
+server int Snuffed_veg_bush_spawn_mode = 1;
+server bool Snuffed_veg_bush_no_liquid = true;
+
+server int Snuffed_veg_tree_spawns = 0;
+server bool Snuffed_veg_tree_enable_scale = true;
+server float Snuffed_veg_tree_min_scale = 0.3;
+server float Snuffed_veg_tree_max_scale = 0.8;
+server int Snuffed_veg_tree_spawn_mode = 1;
+server bool Snuffed_veg_tree_no_liquid = true;
+
+// FLOWERS (HACX)
+server int HacX_flo_spawns = 0;
+server int HacX_flo_spawn_mode = 1;
+server bool HacX_flo_no_liquid = true;
+
+// PUMPKINS (TRICK AND TEAR 2)
+server int TAT2_pum_total_spawns = 0;
+server bool TAT2_pum_enable_scale = false;
+server float TAT2_pum_min_scale = 0.7;
+server float TAT2_pum_max_scale = 1.5;
+server int TAT2_pum_spawn_mode = 0;
+server bool TAT2_pum_no_liquid = true;
+
+// MUSHROOMS - SMALL MUSHROOMS (CAPTAIN TOENAIL)
+server int CT_smus_spawns = 0;
+server bool CT_smus_enable_scale = false;
+server float CT_smus_min_scale = 0.7;
+server float CT_smus_max_scale = 1.1;
+server int CT_smus_spawn_mode = 1;
+server bool CT_smus_no_liquid = true;
+
+// MUSHROOMS - MEDIUM MUSHROOMS (CAPTAIN TOENAIL)
+server int CT_mmus_spawns = 0;
+server bool CT_mmus_enable_scale = false;
+server float CT_mmus_min_scale = 0.7;
+server float CT_mmus_max_scale = 1.1;
+server int CT_mmus_spawn_mode = 1;
+server bool CT_mmus_no_liquid = true;
+
+// MUSHROOMS - BIG MUSHROOMS (CAPTAIN TOENAIL)
+server int CT_bmus_spawns = 0;
+server bool CT_bmus_enable_scale = true;
+server float CT_bmus_min_scale = 0.9;
+server float CT_bmus_max_scale = 0.9;
+server int CT_bmus_spawn_mode = 1;
+server bool CT_bmus_no_liquid = true;
+
+// MUSHROOMS - GIANT MUSHROOMS (CAPTAIN TOENAIL)
+server int CT_gmus_spawns = 0;
+server bool CT_gmus_enable_scale = true;
+server float CT_gmus_min_scale = 0.8;
+server float CT_gmus_max_scale = 0.8;
+server int CT_gmus_spawn_mode = 1;
+server bool CT_gmus_no_liquid = true;
+
+// BOTTLES (OUTPOSTS OF THE WASTELAND)
+server int OotW_bot_spawns = 0;
+server int OotW_bot_spawn_mode = 0;
+server bool OotW_bot_no_liquid = true;
+
+// BOTTLES (ASHES 2063)
+server int Ashes_bot_spawns = 0;
+server int Ashes_bot_spawn_mode = 0;
+server bool Ashes_bot_no_liquid = true;
+
+// TRASH (ASHES 2063)
+server int Ashes_trh_spawns = 0;
+server int Ashes_trh_spawn_mode = 0;
+server bool Ashes_trh_no_liquid = true;
+
+// POTTERY (HEXEN)
+server int Hexen_pot_spawns = 0;
+server bool Hexen_pot_enable_scale = false;
+server float Hexen_pot_min_scale = 0.7;
+server float Hexen_pot_max_scale = 1.1;
+server int Hexen_pot_spawn_mode = 2;
+server bool Hexen_pot_no_liquid = true;
+
+// STONE HEADS (NECRODOME)
+server int ND_sto_spawns = 0;
+server bool ND_sto_enable_scale = true;
+server float ND_sto_min_scale = 0.3;
+server float ND_sto_max_scale = 0.6;
+server int ND_sto_spawn_mode = 1;
+server bool ND_sto_no_liquid = false;
+
+// HELL GROWTH (DOOM (BETA))
+server int Doom_Beta_gro_spawns = 0;
+server bool Doom_Beta_gro_enable_scale = true;
+server float Doom_Beta_gro_min_scale = 0.7;
+server float Doom_Beta_gro_max_scale = 0.7;
+server int Doom_Beta_gro_spawn_mode = 1;
+server bool Doom_Beta_gro_no_liquid = true;
+
+// CACTUSES (CAPTAIN TOENAIL)
+server int CT_cac_spawns = 0;
+server bool CT_cac_enable_scale = true;
+server float CT_cac_min_scale = 0.3;
+server float CT_cac_max_scale = 1.1;
+server int CT_cac_spawn_mode = 1;
+server bool CT_cac_no_liquid = true;
+
+// CRYSTALS - FLOOR CRYSTALS (CAPTAIN TOENAIL)
+server int CT_fcry_spawns = 0;
+server bool CT_fcry_enable_scale = true;
+server float CT_fcry_min_scale = 0.2;
+server float CT_fcry_max_scale = 0.3;
+server int CT_fcry_spawn_mode = 0;
+server bool CT_fcry_no_liquid = true;
+
+// CRYSTALS - HANGING CRYSTALS (CAPTAIN TOENAIL)
+server int CT_hcry_spawns = 0;
+server bool CT_hcry_enable_scale = true;
+server float CT_hcry_min_scale = 0.2;
+server float CT_hcry_max_scale = 0.3;
+server int CT_hcry_spawn_mode = 2;
+server bool CT_hcry_no_liquid = false;
+
+// TRASHCANS (DUKE NUKEM 3D)
+server int DN3D_trc_spawns = 0;
+server bool DN3D_trc_enable_scale = false;
+server float DN3D_trc_min_scale = 0.7;
+server float DN3D_trc_max_scale = 1.1;
+server int DN3D_trc_spawn_mode = 0;
+server bool DN3D_trc_no_liquid = true;
+
+// JUNK (NECRODOME)
+server int ND_jun_spawns = 0;
+server bool ND_jun_enable_scale = true;
+server float ND_jun_min_scale = 0.2;
+server float ND_jun_max_scale = 0.6;
+server int ND_jun_spawn_mode = 0;
+server bool ND_jun_no_liquid = true;
+
+// ROCKS (KNEE-DEEP IN ZDOOM)
+server int KDiZDoom_roc_spawns = 0;
+server bool KDiZDoom_roc_enable_scale = true;
+server float KDiZDoom_roc_min_scale = 0.2;
+server float KDiZDoom_roc_max_scale = 0.8;
+server int KDiZDoom_roc_spawn_mode = 1;
+server bool KDiZDoom_roc_no_liquid = true;
+
+// ROCKS - GRAY ROCKS (CAPTAIN TOENAIL)
+server int CT_groc_spawns = 0;
+server bool CT_groc_enable_scale = true;
+server float CT_groc_min_scale = 0.2;
+server float CT_groc_max_scale = 0.8;
+server int CT_groc_spawn_mode = 1;
+server bool CT_groc_no_liquid = true;
+
+// ROCKS - BROWN ROCKS (CAPTAIN TOENAIL)
+server int CT_broc_spawns = 0;
+server bool CT_broc_enable_scale = true;
+server float CT_broc_min_scale = 0.2;
+server float CT_broc_max_scale = 0.8;
+server int CT_broc_spawn_mode = 1;
+server bool CT_broc_no_liquid = true;
+
+// ROCKS - BLACK ROCKS (CAPTAIN TOENAIL)
+server int CT_kroc_spawns = 0;
+server bool CT_kroc_enable_scale = true;
+server float CT_kroc_min_scale = 0.2;
+server float CT_kroc_max_scale = 0.8;
+server int CT_kroc_spawn_mode = 1;
+server bool CT_kroc_no_liquid = true;
+
+// PIPES (DUKE NUKEM 3D)
+server int DN3D_pip_spawns = 0;
+server bool DN3D_pip_enable_scale = false;
+server float DN3D_pip_min_scale = 0.7;
+server float DN3D_pip_max_scale = 1.1;
+server int DN3D_pip_spawn_mode = 2;
+server bool DN3D_pip_no_liquid = true;
+
+// CHAINS (PSX DOOM)
+server int PSXDoom_cha_spawns = 0;
+server bool PSXDoom_cha_enable_scale = false;
+server float PSXDoom_cha_min_scale = 0.7;
+server float PSXDoom_cha_max_scale = 1.1;
+server int PSXDoom_cha_spawn_mode = 2;
+server bool PSXDoom_cha_no_liquid = false;
+
+// FIRE (DOOM)
+server int Doom_fir_spawns = 0;
+server bool Doom_fir_enable_scale = true;
+server float Doom_fir_min_scale = 0.5;
+server float Doom_fir_max_scale = 2.5;
+server int Doom_fir_spawn_mode = 0;
+server bool Doom_fir_no_liquid = true;
+
+// GIFTS (SANTA'S OUTBACK BENDER)
+server int SOB_orn_gift_spawns = 0;
+server bool SOB_orn_gift_enable_scale = true;
+server float SOB_orn_gift_min_scale = 0.6;
+server float SOB_orn_gift_max_scale = 1.3;
+server int SOB_orn_gift_spawn_mode = 0;
+server bool SOB_orn_gift_no_liquid = true;
+
+// BALLS (SANTA'S OUTBACK BENDER)
+server int SOB_orn_ball_spawns = 0;
+server bool SOB_orn_ball_enable_scale = true;
+server float SOB_orn_ball_min_scale = 0.3;
+server float SOB_orn_ball_max_scale = 0.3;
+server int SOB_orn_ball_spawn_mode = 2;
+server bool SOB_orn_ball_no_liquid = false;
+
+// FOG (ZRRION THE INSECT)
+server int zti_fog_spawns = 0;
+server float zti_fog_alpha = 0.3;
+server bool zti_fog_enable_scale = true;
+server float zti_fog_min_scale = 1.5;
+server float zti_fog_max_scale = 1.5;
+server int zti_fog_spawn_mode = 1;
+server bool zti_fog_no_liquid = false;
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================

@@ -1,0 +1,3792 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+version "4.10"
+
+// Base class for actors
+class DecorizatorActor : Actor
+{
+    Default
+    {
+        Radius 16;
+        Height 8;
+        -FLOORCLIP;
+        -SOLID;
+    }
+}
+
+// Base class for hanging actors
+class DecorizatorActorHanging : Actor
+{
+    Default
+    {
+        Radius 14;
+        Height 0;
+        +NOGRAVITY;
+        -FLOORCLIP;
+        -SOLID;
+    }
+}
+
+// Base class for flying actors
+class DecorizatorActorFlying : Actor
+{
+    Default
+    {
+        Radius 16;
+        Height 0;
+        +NOGRAVITY;
+        -FLOORCLIP;
+        -SOLID;
+    }
+}
+
+// Individual corpses variants (Doom)
+class DoomCorpse1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			COR1 A -1;
+			Stop;
+	}
+}
+
+class DoomCorpse2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			COR1 B -1;
+			Stop;
+	}
+}
+
+class DoomCorpse3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			COR1 C -1;
+			Stop;
+	}
+}
+
+// Individual corpses variants (Ashes 2063)
+class AshesCorpse1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 D -1;
+			Stop;
+	}
+}
+
+class AshesCorpse2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 E -1;
+			Stop;
+	}
+}
+
+class AshesCorpse3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 F -1;
+			Stop;
+	}
+}
+
+class AshesCorpse4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 G -1;
+			Stop;
+	}
+}
+
+class AshesCorpse5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 H -1;
+			Stop;
+	}
+}
+
+class AshesCorpse6 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 I -1;
+			Stop;
+	}
+}
+
+class AshesCorpse7 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 J -1;
+			Stop;
+	}
+}
+
+class AshesCorpse8 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 K -1;
+			Stop;
+	}
+}
+
+class AshesCorpse9 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 L -1;
+			Stop;
+	}
+}
+
+class AshesCorpse10 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 M -1;
+			Stop;
+	}
+}
+
+// Individual remains variants (Doom)
+class DoomRemains1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 A -1;
+			Stop;
+	}
+}
+
+class DoomRemains2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 B -1;
+			Stop;
+	}
+}
+
+class DoomRemains3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 C -1;
+			Stop;
+	}
+}
+
+class DoomRemains4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 D -1;
+			Stop;
+	}
+}
+
+class DoomRemains5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 E -1;
+			Stop;
+	}
+}
+
+class DoomRemains6 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 F -1;
+			Stop;
+	}
+}
+
+class DoomRemains7 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 G -1;
+			Stop;
+	}
+}
+
+class DoomRemains8 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 H -1;
+			Stop;
+	}
+}
+
+// Individual remains variants (Return of the King)
+class RotKRemains1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 M -1;
+			Stop;
+	}
+}
+
+class RotKRemains2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 N -1;
+			Stop;
+	}
+}
+
+class RotKRemains3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 O -1;
+			Stop;
+	}
+}
+
+class RotKRemains4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 P -1;
+			Stop;
+	}
+}
+
+class RotKRemains5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 Q -1;
+			Stop;
+	}
+}
+
+class RotKRemains6 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 S -1;
+			Stop;
+	}
+}
+
+class RotKRemains7 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 T -1;
+			Stop;
+	}
+}
+
+class RotKRemains8 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 U -1;
+			Stop;
+	}
+}
+
+class RotKRemains9 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 V -1;
+			Stop;
+	}
+}
+
+class RotKRemains10 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 W -1;
+			Stop;
+	}
+}
+
+class RotKRemains11 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 X -1;
+			Stop;
+	}
+}
+
+class RotKRemains12 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 Y -1;
+			Stop;
+	}
+}
+
+// Individual remains variants (Knee-Deep in ZDoom)
+class KDiZDoomRemains1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 I -1;
+			Stop;
+	}
+}
+
+class KDiZDoomRemains2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 J -1;
+			Stop;
+	}
+}
+
+class KDiZDoomRemains3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 K -1;
+			Stop;
+	}
+}
+
+class KDiZDoomRemains4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			REM1 L -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (Doom)
+class DoomPikes1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			PIK1 A -1;
+			Stop;
+	}
+}
+
+class DoomPikes2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			PIK1 B -1;
+			Stop;
+	}
+}
+
+class DoomPikes3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			PIK1 C -1;
+			Stop;
+	}
+}
+
+class DoomPikes4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			PIK1 D -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (Ashes 2063)
+class AshesPikes1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 E -1;
+			Stop;
+	}
+}
+
+class AshesPikes2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 F -1;
+			Stop;
+	}
+}
+
+class AshesPikes3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 G -1;
+			Stop;
+	}
+}
+
+class AshesPikes4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 H -1;
+			Stop;
+	}
+}
+
+class AshesPikes5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 I -1;
+			Stop;
+	}
+}
+
+// Individual hanging bodies variants (Doom)
+class DoomHanging1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 A -1;
+			Stop;
+	}
+}
+
+class DoomHanging2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 B -1;
+			Stop;
+	}
+}
+
+class DoomHanging3 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 C -1;
+			Stop;
+	}
+}
+
+class DoomHanging4 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 D -1;
+			Stop;
+	}
+}
+
+class DoomHanging5 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 E -1;
+			Stop;
+	}
+}
+
+class DoomHanging6 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 F -1;
+			Stop;
+	}
+}
+
+class DoomHanging7 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 G -1;
+			Stop;
+	}
+}
+
+class DoomHanging8 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 H -1;
+			Stop;
+	}
+}
+
+class DoomHanging9 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 I -1;
+			Stop;
+	}
+}
+
+class DoomHanging10 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 J -1;
+			Stop;
+	}
+}
+
+class DoomHanging11 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 K -1;
+			Stop;
+	}
+}
+
+// Individual hanging bodies variants (Ashes 2063)
+class AshesHanging1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 L -1;
+			Stop;
+	}
+}
+
+class AshesHanging2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 M -1;
+			Stop;
+	}
+}
+
+class AshesHanging3 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 N -1;
+			Stop;
+	}
+}
+
+class AshesHanging4 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 O -1;
+			Stop;
+	}
+}
+
+class AshesHanging5 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 P -1;
+			Stop;
+	}
+}
+
+// Individual bone piles variants (ShadowCaster)
+class SCBonePiles1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BNP1 A -1;
+			Stop;
+	}
+}
+
+class SCBonePiles2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BNP1 B -1;
+			Stop;
+	}
+}
+
+class SCBonePiles3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BNP1 C -1;
+			Stop;
+	}
+}
+
+class SCBonePiles4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BNP1 D -1;
+			Stop;
+	}
+}
+
+class SCBonePiles5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BNP1 E -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (AltGibDeaths)
+class AGDPikes1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 C -1;
+			Stop;
+	}
+}
+
+class AGDPikes2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 D -1;
+			Stop;
+	}
+}
+
+class AGDPikes3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 E -1;
+			Stop;
+	}
+}
+
+class AGDPikes4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 F -1;
+			Stop;
+	}
+}
+
+class AGDPikes5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 G -1;
+			Stop;
+	}
+}
+
+class AGDPikes6 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 H -1;
+			Stop;
+	}
+}
+
+class AGDPikes7 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 I -1;
+			Stop;
+	}
+}
+
+class AGDPikes8 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 J -1;
+			Stop;
+	}
+}
+
+class AGDPikes9 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 K -1;
+			Stop;
+	}
+}
+
+// Individual corpses variants (Romero's Doom Dump)
+class RDDCorpse1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 N -1;
+			Stop;
+	}
+}
+
+class RDDCorpse2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 O -1;
+			Stop;
+	}
+}
+
+class RDDCorpse3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			COR1 P -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (Romero's Doom Dump)
+class RDDPikes1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 O -1;
+			Stop;
+	}
+}
+
+class RDDPikes2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 P -1;
+			Stop;
+	}
+}
+
+class RDDPikes3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 Q -1;
+			Stop;
+	}
+}
+
+class RDDPikes4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 S -1;
+			Stop;
+	}
+}
+
+class RDDPikes5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 T -1;
+			Stop;
+	}
+}
+
+class RDDPikes6 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 U -1;
+			Stop;
+	}
+}
+
+// Individual hanging bodies variants (Romero's Doom Dump)
+class RDDHanging1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 Y -1;
+			Stop;
+	}
+}
+
+class RDDHanging2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 Z -1;
+			Stop;
+	}
+}
+
+class RDDHanging3 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 A -1;
+			Stop;
+	}
+}
+
+class RDDHanging4 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 B -1;
+			Stop;
+	}
+}
+
+class RDDHanging5 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 C -1;
+			Stop;
+	}
+}
+
+class RDDHanging6 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 D -1;
+			Stop;
+	}
+}
+
+class RDDHanging7 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 E -1;
+			Stop;
+	}
+}
+
+class RDDHanging8 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 F -1;
+			Stop;
+	}
+}
+
+class RDDHanging9 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 G -1;
+			Stop;
+	}
+}
+
+class RDDHanging10 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 H -1;
+			Stop;
+	}
+}
+
+class RDDHanging11 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 I -1;
+			Stop;
+	}
+}
+
+class RDDHanging12 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 J -1;
+			Stop;
+	}
+}
+
+// Individual hanging bodies variants (ItsNatureToDie)
+class INTDHanging1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 Q -1;
+			Stop;
+	}
+}
+
+class INTDHanging2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 S -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (Skulltag)
+class STPikes1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 V -1;
+			Stop;
+	}
+}
+
+class STPikes2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 W -1;
+			Stop;
+	}
+}
+
+class STPikes3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 X -1;
+			Stop;
+	}
+}
+
+class STPikes4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 Y -1;
+			Stop;
+	}
+}
+
+class STPikes5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 Z -1;
+			Stop;
+	}
+}
+
+// Individual remains variants (Wolfenstein 3D)
+class W3DRemains1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			REM2 A -1;
+			Stop;
+	}
+}
+
+class W3DRemains2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			REM2 B -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (Wolfenstein 3D)
+class W3DPikes1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 A -1;
+			Stop;
+	}
+}
+
+class W3DPikes2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK2 B -1;
+			Stop;
+	}
+}
+
+// Individual hanging bodies variants (Hexen)
+class HexenHanging1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 K -1;
+			Stop;
+	}
+}
+
+class HexenHanging2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 L -1;
+			Stop;
+	}
+}
+
+class HexenHanging3 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 M -1;
+			Stop;
+	}
+}
+
+class HexenHanging4 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 N -1;
+			Stop;
+	}
+}
+
+class HexenHanging5 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN2 O -1;
+			Stop;
+	}
+}
+
+// Individual hanging bodies variants (Quake)
+class QuakeHanging1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 T -1;
+			Stop;
+	}
+}
+
+class QuakeHanging2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 U -1;
+			Stop;
+	}
+}
+
+class QuakeHanging3 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 V -1;
+			Stop;
+	}
+}
+
+class QuakeHanging4 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 W -1;
+			Stop;
+	}
+}
+
+class QuakeHanging5 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			HAN1 X -1;
+			Stop;
+	}
+}
+
+// Individual pikes variants (Hellraiser)
+class HRPikes1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 J -1;
+			Stop;
+	}
+}
+
+class HRPikes2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 K -1;
+			Stop;
+	}
+}
+
+class HRPikes3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 L -1;
+			Stop;
+	}
+}
+
+class HRPikes4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 M -1;
+			Stop;
+	}
+}
+
+class HRPikes5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIK1 N -1;
+			Stop;
+	}
+}
+
+// Individual grass variants (The Economy of the Dead)
+class TEotDGrass1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn: 
+			GRA1 A -1; 
+			Stop;
+	}
+}
+
+// Individual Autumn variants (The Economy of the Dead)
+class TEotDGrass2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn: 
+			GRA1 B -1; 
+			Stop;
+	}
+}
+
+// Individual tree variants (The Economy of the Dead)
+class TEotDTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE1 A -1; 
+			Stop;
+	}
+}
+
+class TEotDTree2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE1 B -1;
+			Stop;
+	}
+}
+class TEotDTree3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE1 C -1;
+			Stop;
+	}
+}
+
+class TEotDTree4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE1 D -1;
+			Stop;
+	}
+}
+
+class TEotDTree5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE1 E -1;
+			Stop;
+	}
+}
+
+class TEotDTree6 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE1 G -1;
+			Stop;
+	}
+}
+
+class TEotDTree7 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE1 H -1;
+			Stop;
+	}
+}
+
+// Individual Autumn variants (The Economy of the Dead)
+class TEotDTree8 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE2 A -1; 
+			Stop;
+	}
+}
+
+class TEotDTree9 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE2 B -1;
+			Stop;
+	}
+}
+class TEotDTree10 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE2 C -1;
+			Stop;
+	}
+}
+
+class TEotDTree11 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE2 D -1;
+			Stop;
+	}
+}
+
+class TEotDTree12 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRE2 E -1;
+			Stop;
+	}
+}
+
+class TEotDTree13 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE2 G -1;
+			Stop;
+	}
+}
+
+class TEotDTree14 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE2 H -1;
+			Stop;
+	}
+}
+
+// Individual dead tree variants (Ashes 2063)
+class AshesTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 A -1; 
+			Stop;
+	}
+}
+
+class AshesTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 B -1; 
+			Stop;
+	}
+}
+
+class AshesTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 C -1; 
+			Stop;
+	}
+}
+
+class AshesTree4 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 D -1; 
+			Stop;
+	}
+}
+
+class AshesTree5 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 E -1; 
+			Stop;
+	}
+}
+
+class AshesTree6 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 F -1; 
+			Stop;
+	}
+}
+
+class AshesTree7 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 G -1; 
+			Stop;
+	}
+}
+
+// Individual tree variants (Auger;Zenith)
+class AZTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 H -1; 
+			Stop;
+	}
+}
+
+class AZTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 I -1; 
+			Stop;
+	}
+}
+
+class AZTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 J -1; 
+			Stop;
+	}
+}
+
+// Individual dead tree variants (Hexen)
+class HexenDeadTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 K -1; 
+			Stop;
+	}
+}
+
+class HexenDeadTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 L -1; 
+			Stop;
+	}
+}
+
+// Individual swamp tree variants (Hexen)
+class HexenSwampTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 M -1; 
+			Stop;
+	}
+}
+
+class HexenSwampTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 N -1; 
+			Stop;
+	}
+}
+
+class HexenSwampTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 O -1; 
+			Stop;
+	}
+}
+
+class HexenSwampTree4 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 P -1; 
+			Stop;
+	}
+}
+
+class HexenSwampTree5 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 Q -1; 
+			Stop;
+	}
+}
+
+// Individual tree variants (Strife)
+class StrifeTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 R -1; 
+			Stop;
+	}
+}
+
+class StrifeTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 S -1; 
+			Stop;
+	}
+}
+
+// Individual snowy tree variants (Daggerfall)
+class DFSnowyTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 L -1; 
+			Stop;
+	}
+}
+
+class DFSnowyTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 M -1; 
+			Stop;
+	}
+}
+
+class DFSnowyTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 N -1; 
+			Stop;
+	}
+}
+
+class DFSnowyTree4 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 O -1; 
+			Stop;
+	}
+}
+
+class DFSnowyTree5 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 P -1; 
+			Stop;
+	}
+}
+
+class DFSnowyTree6 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 Q -1; 
+			Stop;
+	}
+}
+
+// Individual autumn tree variants (Hexen 64)
+class Hexen64AutumnTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 D -1; 
+			Stop;
+	}
+}
+
+class Hexen64AutumnTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 E -1; 
+			Stop;
+	}
+}
+
+class Hexen64AutumnTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 F -1; 
+			Stop;
+	}
+}
+
+class Hexen64AutumnTree4 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 G -1; 
+			Stop;
+	}
+}
+
+// Individual tree variants (Necrodome)
+class NDTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 H -1; 
+			Stop;
+	}
+}
+
+class NDTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 I -1; 
+			Stop;
+	}
+}
+
+// Individual snowy tree variants (Necrodome)
+class NDSnowyTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 J -1; 
+			Stop;
+	}
+}
+
+class NDSnowyTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 K -1; 
+			Stop;
+	}
+}
+
+// Individual palm variants (Necrodome)
+class NDPalm1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			PAL1 A -1; 
+			Stop;
+	}
+}
+
+class NDPalm2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			PAL1 B -1; 
+			Stop;
+	}
+}
+
+class NDPalm3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			PAL1 C -1; 
+			Stop;
+	}
+}
+
+
+// Individual hell tree variants (Bloax)
+class BloaxHellTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 T -1; 
+			Stop;
+	}
+}
+
+class BloaxHellTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 U -1; 
+			Stop;
+	}
+}
+
+class BloaxHellTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 V -1; 
+			Stop;
+	}
+}
+
+class BloaxHellTree4 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 W -1; 
+			Stop;
+	}
+}
+
+class BloaxHellTree5 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 X -1; 
+			Stop;
+	}
+}
+
+class BloaxHellTree6 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 Y -1; 
+			Stop;
+	}
+}
+
+class BloaxHellTree7 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE3 Z -1; 
+			Stop;
+	}
+}
+
+// Individual flesh tree variants (Bloax)
+class BloaxFleshTree1 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 A -1; 
+			Stop;
+	}
+}
+
+class BloaxFleshTree2 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 B -1; 
+			Stop;
+	}
+}
+
+class BloaxFleshTree3 : DecorizatorActor
+{ 
+	States
+	{
+		Spawn: 
+			TRE4 C -1; 
+			Stop;
+	}
+}
+
+// Individual flower variants (HacX)
+class HacXFlower1 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			FLO1 A -1; 
+			Stop; 
+	} 
+}
+
+class HacXFlower2 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			FLO1 B -1; 
+			Stop; 
+	} 
+}
+
+class HacXFlower3 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			FLO1 C -1; 
+			Stop; 
+	} 
+}
+
+class HacXFlower4 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			FLO1 D -1; 
+			Stop; 
+	} 
+}
+
+class HacXFlower5 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			FLO1 E -1; 
+			Stop; 
+	} 
+}
+
+// Individual bush variants (Strife)
+class StrifeBush1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 G -1;
+			Stop;
+	}
+}
+
+class StrifeBush2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 H -1;
+			Stop;
+	}
+}
+
+class StrifeBush3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 I -1;
+			Stop;
+	}
+}
+
+// Individual bush variants (OSJC)
+class OSJCBush1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 A -1;
+			Stop;
+	}
+}
+
+class OSJCBush2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 B -1;
+			Stop;
+	}
+}
+
+class OSJCBush3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 C -1;
+			Stop;
+	}
+}
+
+class OSJCBush4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 D -1;
+			Stop;
+	}
+}
+
+class OSJCBush5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 E -1;
+			Stop;
+	}
+}
+
+class OSJCBush6 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 F -1;
+			Stop;
+	}
+}
+
+// Individual bush variants (Necrodome)
+class NDBush1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 J -1;
+			Stop;
+	}
+}
+
+class NDBush2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			BUS1 K -1;
+			Stop;
+	}
+}
+
+// Individual grass variants (Snuffed)
+class SnuffedGrass1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			GRA1 C -1;
+			Stop;
+	}
+}
+
+class SnuffedGrass2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			GRA1 D -1;
+			Stop;
+	}
+}
+
+// Individual bushes variants (Snuffed)
+class SnuffedBush1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BUS1 L -1;
+			Stop;
+	}
+}
+
+class SnuffedBush2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			BUS1 M -1;
+			Stop;
+	}
+}
+
+// Individual tree variants (Snuffed)
+class SnuffedTree1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE4 S -1;
+			Stop;
+	}
+}
+
+class SnuffedTree2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE4 T -1;
+			Stop;
+	}
+}
+
+class SnuffedTree3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE4 U -1;
+			Stop;
+	}
+}
+
+class SnuffedTree4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			TRE4 V -1;
+			Stop;
+	}
+}
+
+// Individual small mushroom variants (Captain Toenail)
+class CTSmallMushroom1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSS A -1;
+			Stop;
+	}
+}
+
+class CTSmallMushroom2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSS B -1;
+			Stop;
+	}
+}
+
+class CTSmallMushroom3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSS C -1;
+			Stop;
+	}
+}
+
+class CTSmallMushroom4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSS D -1;
+			Stop;
+	}
+}
+
+class CTSmallMushroom5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSS E -1;
+			Stop;
+	}
+}
+
+// Individual medium mushroom variants (Captain Toenail)
+class CTMediumMushroom1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSM A -1;
+			Stop;
+	}
+}
+
+class CTMediumMushroom2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSM B -1;
+			Stop;
+	}
+}
+
+class CTMediumMushroom3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSM C -1;
+			Stop;
+	}
+}
+
+class CTMediumMushroom4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSM D -1;
+			Stop;
+	}
+}
+
+class CTMediumMushroom5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSM E -1;
+			Stop;
+	}
+}
+
+// Individual big mushroom variants (Captain Toenail)
+class CTBigMushroom1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSB A -1;
+			Stop;
+	}
+}
+
+class CTBigMushroom2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSB B -1;
+			Stop;
+	}
+}
+
+class CTBigMushroom3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSB C -1;
+			Stop;
+	}
+}
+
+class CTBigMushroom4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSB D -1;
+			Stop;
+	}
+}
+
+class CTBigMushroom5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSB E -1;
+			Stop;
+	}
+}
+
+// Individual giant mushroom variants (Captain Toenail)
+class CTGiantMushroom1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSG A -1;
+			Stop;
+	}
+}
+
+class CTGiantMushroom2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSG B -1;
+			Stop;
+	}
+}
+
+class CTGiantMushroom3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSG C -1;
+			Stop;
+	}
+}
+
+class CTGiantMushroom4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSG D -1;
+			Stop;
+	}
+}
+
+class CTGiantMushroom5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			MUSG E -1;
+			Stop;
+	}
+}
+
+// Individual pumpkin variants (Trick and Tear 2)
+class TAT2Pumpkin1 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			PUM1 A -1; 
+			Stop; 
+	} 
+}
+
+class TAT2Pumpkin2 : DecorizatorActor 
+{
+	States
+	{
+		Spawn:
+			PUM1 B -1 Bright;
+			Stop;
+	}
+}
+
+class TAT2Pumpkin3 : DecorizatorActor 
+{
+	States
+	{
+		Spawn:
+			PUM1 C -1;
+			Stop;
+	}
+}
+
+class TAT2Pumpkin4 : DecorizatorActor 
+{
+	States
+	{
+		Spawn:
+			PUM1 D -1 Bright;
+			Stop;
+	}
+}
+
+// Individual bottle variants (Outposts of the Wasteland)
+class OotWBottle1 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 A -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle2 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 B -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle3 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 C -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle4 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 D -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle5 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 E -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle6 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 F -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle7 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 G -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle8 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 H -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle9 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 I -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle10 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 J -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle11 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 K -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle12 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 L -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle13 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 M -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle14 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 N -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle15 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 O -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle16 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 P -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle17 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 Q -1; 
+			Stop; 
+	} 
+}
+
+class OotWBottle18 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT1 R -1; 
+			Stop; 
+	} 
+}
+
+// Individual bottle variants (Ashes 2063)
+class AshesBottle1 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 A -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle2 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 B -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle3 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 C -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle4 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 D -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle5 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 E -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle6 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 F -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle7 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 G -1; 
+			Stop; 
+	} 
+}
+
+class AshesBottle8 : DecorizatorActor 
+{ 
+	States 
+	{ 
+		Spawn: 
+			BOT2 H -1; 
+			Stop; 
+	} 
+}
+
+// Individual trash variants (Ashes 2063)
+class AshesTrash1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 A -1;
+			Stop;
+	}
+}
+
+class AshesTrash2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 B -1;
+			Stop;
+	}
+}
+
+class AshesTrash3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 C -1;
+			Stop;
+	}
+}
+
+class AshesTrash4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 D -1;
+			Stop;
+	}
+}
+
+class AshesTrash5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 E -1;
+			Stop;
+	}
+}
+
+class AshesTrash6 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 F -1;
+			Stop;
+	}
+}
+
+class AshesTrash7 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 G -1;
+			Stop;
+	}
+}
+
+// Individual pottery variants (Hexen)
+class HexenPottery1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			POT1 A -1;
+			Stop;
+	}
+}
+
+class HexenPottery2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			POT1 B -1;
+			Stop;
+	}
+}
+
+class HexenPottery3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			POT1 C -1;
+			Stop;
+	}
+}
+
+class HexenPottery4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			POT1 D -1;
+			Stop;
+	}
+}
+
+class HexenPottery5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			POT1 E -1;
+			Stop;
+	}
+}
+
+class HexenPottery6 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			POT1 F -1;
+			Stop;
+	}
+}
+
+// Individual stone head variants (Necrodome)
+class NDStoneHead1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			STO1 A -1;
+			Stop;
+	}
+}
+
+class NDStoneHead2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			STO1 B -1;
+			Stop;
+	}
+}
+
+class NDStoneHead3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			STO1 C -1;
+			Stop;
+	}
+}
+
+class NDStoneHead4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			STO1 D -1;
+			Stop;
+	}
+}
+
+class NDStoneHead5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			STO1 E -1;
+			Stop;
+	}
+}
+
+// Individual hell growth variants (Doom (Beta))
+class DoomBetaGrowth1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			HEL1 A -1;
+			Stop;
+	}
+}
+
+class DoomBetaGrowth2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			HEL1 B -1;
+			Stop;
+	}
+}
+
+// Individual cactus variants (Captain Toenail)
+class CTCactus1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CAC1 A -1;
+			Stop;
+	}
+}
+
+class CTCactus2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CAC1 B -1;
+			Stop;
+	}
+}
+
+class CTCactus3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CAC1 C -1;
+			Stop;
+	}
+}
+
+class CTCactus4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CAC1 D -1;
+			Stop;
+	}
+}
+
+// Individual floor crystal variants (Captain Toenail)
+class CTFloorCrystal1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CRY1 A -1 Bright;
+			Stop;
+	}
+}
+
+class CTFloorCrystal2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CRY1 B -1 Bright;
+			Stop;
+	}
+}
+
+class CTFloorCrystal3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CRY1 C -1 Bright;
+			Stop;
+	}
+}
+
+class CTFloorCrystal4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CRY1 D -1 Bright;
+			Stop;
+	}
+}
+
+class CTFloorCrystal5 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CRY1 E -1 Bright;
+			Stop;
+	}
+}
+
+class CTFloorCrystal6 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			CRY1 F -1 Bright;
+			Stop;
+	}
+}
+
+// Individual hanging crystal variants (Captain Toenail)
+class CTHangingCrystal1 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			CRY1 G -1 Bright;
+			Stop;
+	}
+}
+
+class CTHangingCrystal2 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			CRY1 H -1 Bright;
+			Stop;
+	}
+}
+
+class CTHangingCrystal3 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			CRY1 I -1 Bright;
+			Stop;
+	}
+}
+
+class CTHangingCrystal4 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			CRY1 J -1 Bright;
+			Stop;
+	}
+}
+
+class CTHangingCrystal5 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			CRY1 K -1 Bright;
+			Stop;
+	}
+}
+
+class CTHangingCrystal6 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			CRY1 L -1 Bright;
+			Stop;
+	}
+}
+
+// Individual trashcan variants (Duke Nukem 3D)
+class DN3DTrashcan1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 H -1;
+			Stop;
+	}
+}
+
+class DN3DTrashcan2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			TRA1 I -1;
+			Stop;
+	}
+}
+
+// Individual junk variants (Necrodome)
+class NDJunk1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			JUN1 A -1;
+			Stop;
+	}
+}
+
+class NDJunk2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			JUN1 B -1;
+			Stop;
+	}
+}
+
+// Individual rock variants (Knee-Deep in ZDoom)
+class KDiZDoomRock1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 A -1;
+			Stop;
+	}
+}
+
+class KDiZDoomRock2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 B -1;
+			Stop;
+	}
+}
+
+class KDiZDoomRock3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 C -1;
+			Stop;
+	}
+}
+
+// Individual gray rock variants (Captain Toenail)
+class CTGrayRock1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 D -1;
+			Stop;
+	}
+}
+
+class CTGrayRock2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 E -1;
+			Stop;
+	}
+}
+
+class CTGrayRock3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 F -1;
+			Stop;
+	}
+}
+
+// Individual brown rock variants (Captain Toenail)
+class CTBrownRock1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 G -1;
+			Stop;
+	}
+}
+
+class CTBrownRock2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 H -1;
+			Stop;
+	}
+}
+
+class CTBrownRock3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 I -1;
+			Stop;
+	}
+}
+
+// Individual black rock variants (Captain Toenail)
+class CTBlackRock1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 J -1;
+			Stop;
+	}
+}
+
+class CTBlackRock2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 K -1;
+			Stop;
+	}
+}
+
+class CTBlackRock3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			ROC1 L -1;
+			Stop;
+	}
+}
+
+// Individual pipe variants (Duke Nukem 3D)
+class DN3DPipe1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIP1 A -1;
+			Stop;
+	}
+}
+
+class DN3DPipe2 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIP1 B -1;
+			Stop;
+	}
+}
+
+class DN3DPipe3 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIP1 C -1;
+			Stop;
+	}
+}
+
+class DN3DPipe4 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIP1 D -1;
+			Stop;
+	}
+}
+
+class DN3DPipe5 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			PIP1 E -1;
+			Stop;
+	}
+}
+
+// Individual chains variants (PSX Doom)
+class PSXDoomChains1 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			CHA1 A -1;
+			Stop;
+	}
+}
+
+class PSXDoomChains2 : DecorizatorActorHanging
+{
+	States
+	{
+		Spawn:
+			CHA1 B -1;
+			Stop;
+	}
+}
+
+// Individual fire variant (Doom)
+class DoomFire1 : DecorizatorActor
+{
+	States
+	{
+		Spawn:
+			FIR1 ABC 4 Bright;
+			Loop;
+	}
+}
+
+// Individual gifts variants (Santa's Outback Bender)
+class SOBGift1 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			GIF1 A -1;
+			Stop;
+	}
+}
+
+class SOBGift2 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			GIF1 B -1;
+			Stop;
+	}
+}
+
+class SOBGift3 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			GIF1 C -1;
+			Stop;
+	}
+}
+
+class SOBGift4 : DecorizatorActor
+{
+	States
+	{ 
+		Spawn:
+			GIF1 D -1;
+			Stop;
+	}
+}
+
+// Individual hanging balls variants (Santa's Outback Bender)
+class SOBBall1 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			BAL1 W -1;
+			Stop;
+	}
+}
+
+class SOBBall2 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			BAL1 X -1;
+			Stop;
+	}
+}
+
+class SOBBall3 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			BAL1 Y -1;
+			Stop;
+	}
+}
+
+class SOBBall4 : DecorizatorActorHanging
+{
+	States
+	{ 
+		Spawn:
+			BAL1 Z -1;
+			Stop;
+	}
+}
+
+// Individual fog variants (zrrion the insect)
+class ztiFog1 : DecorizatorActorFlying
+{
+    Default
+    {
+        RenderStyle "Translucent";
+    }
+    States
+    {
+		Spawn:
+			FOG1 A -1;
+			Stop;
+    }
+}
+
+class ztiFog2 : DecorizatorActorFlying
+{
+    Default
+    {
+        RenderStyle "Translucent";
+    }
+    States
+    {
+		Spawn:
+			FOG1 B -1;
+			Stop;
+    }
+}
+
+// Main event handler that manages procedural decoration spawning
+class DecorizatorHandler : EventHandler
+{
+	private bool IsTooClose(Vector2 pos, double minRadius)
+	{
+		BlockLinesIterator blit = BlockLinesIterator.CreateFromPos((pos.X, pos.Y, 0), minRadius, minRadius);
+		while (blit.Next())
+			{
+				Line ln = blit.CurLine;
+				if (!ln) continue;
+
+				bool isWall = (ln.sidedef[1] == null);
+				if (!isWall && ln.frontsector && ln.backsector)
+				{
+					double frontFloor = ln.frontsector.FloorPlane.ZAtPoint(pos);
+					double backFloor  = ln.backsector.FloorPlane.ZAtPoint(pos);
+					double frontCeil  = ln.frontsector.CeilingPlane.ZAtPoint(pos);
+					double backCeil   = ln.backsector.CeilingPlane.ZAtPoint(pos);
+
+					if (Abs(frontFloor - backFloor) > 1.0 || Abs(frontCeil - backCeil) > 1.0)
+					{
+						isWall = true;
+					}
+				}
+
+				if (isWall)
+				{
+					Vector2 v1 = ln.v1.p;
+					Vector2 v2 = ln.v2.p;
+					Vector2 lineVec = v2 - v1;
+					double lineLenSq = lineVec dot lineVec;
+
+					double t = 0.0;
+					if (lineLenSq > 0.0)
+					{
+						t = clamp(((pos - v1) dot lineVec) / lineLenSq, 0.0, 1.0);
+					}
+					Vector2 closestPoint = v1 + lineVec * t;
+
+					if ((pos - closestPoint).Length() < minRadius)
+					{
+						return true;
+					}
+				}
+			}
+
+			BlockThingsIterator btit = BlockThingsIterator.CreateFromPos(pos.X, pos.Y, 0, 100.0, minRadius, false);
+			while (btit.Next())
+			{
+				Actor other = btit.Thing;
+				if (!other) continue;
+
+				if (other is "DecorizatorActor" || other is "DecorizatorActorHanging" || other is "DecorizatorActorFlying")
+				{
+					if ((pos - other.Pos.XY).Length() < minRadius)
+					{
+						return true;
+					}
+				}
+			}
+
+		return false;
+	}
+	
+    override void WorldLoaded(WorldEvent e)
+    {
+		// Do not run the spawning logic when loading a saved game
+        if (e.IsSaveGame)
+        {
+            return;
+        }
+		
+		// Initialize destroyer of original decorations
+		bool clearDecorations = CVar.GetCVar("dec_clear_decorations").GetBool();
+		
+        if (clearDecorations)
+        {
+            ThinkerIterator it = ThinkerIterator.Create("Actor");
+            Actor mo;
+			
+            while ((mo = Actor(it.Next())))
+            {
+                if (!mo)
+                {
+                    continue;
+                }
+
+                if (mo.player || mo.bNoSector)
+                {
+                    continue;
+                }
+
+				if (
+				mo is "DecorizatorActor" 	||
+				mo is "DecorizatorActorHanging")
+                {
+                    continue;
+                }
+				
+				if (mo is "Inventory" || mo is "PuzzleItem")
+                {
+                    continue;
+                }
+				
+				if (mo is "ExplosiveBarrel" || mo.bMissile)
+                {
+                    continue;
+                }
+				
+				if (mo is "CommanderKeen")
+                {
+                    continue;
+                }
+
+                if (mo.FindState("See") != null || mo.FindState("Missile") != null)
+                {
+                    continue;
+                }
+				
+				mo.Destroy();
+            }
+        }
+
+		// Initialize variables to determine map boundaries
+        double minX = level.Vertexes[0].p.X;
+        double maxX = level.Vertexes[0].p.X;
+        double minY = level.Vertexes[0].p.Y;
+        double maxY = level.Vertexes[0].p.Y;
+
+		// Loop through all vertices to find the absolute outer borders of the level
+        for (int i = 1; i < level.Vertexes.Size(); i++)
+        {
+            minX = Min(minX, level.Vertexes[i].p.X);
+            maxX = Max(maxX, level.Vertexes[i].p.X);
+            minY = Min(minY, level.Vertexes[i].p.Y);
+            maxY = Max(maxY, level.Vertexes[i].p.Y);
+        }
+		
+		SpawnDecorationsGroup("DoomCorpse",  	1, 3, 	"Doom_cor_spawns", "Doom_cor_spawn_mode", "Doom_cor_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DoomRemains", 	1, 8, 	"Doom_rem_spawns", "Doom_rem_spawn_mode", "Doom_rem_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DoomPikes", 		1, 4, 	"Doom_pik_spawns", "Doom_pik_spawn_mode", "Doom_pik_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DoomHanging", 	1, 11, 	"Doom_hng_spawns", "Doom_hng_spawn_mode", "Doom_hng_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AshesCorpse", 	1, 10, "Ashes_cor_spawns", "Ashes_cor_spawn_mode", "Ashes_cor_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AshesPikes", 	1, 5,  "Ashes_pik_spawns", "Ashes_pik_spawn_mode", "Ashes_pik_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AshesHanging", 	1, 5,  "Ashes_hng_spawns", "Ashes_hng_spawn_mode", "Ashes_hng_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("SCBonePiles",     1, 5,  "SC_bone_spawns",      "SC_bone_spawn_mode",      "SC_bone_no_liquid",      "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("KDiZDoomRemains", 1, 4,  "KDiZDoom_rem_spawns", "KDiZDoom_rem_spawn_mode", "KDiZDoom_rem_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("RotKRemains",     1, 12, "RotK_rem_spawns",     "RotK_rem_spawn_mode",     "RotK_rem_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AGDPikes",      1, 9,  "AGD_pik_spawns",     "AGD_pik_spawn_mode",     "AGD_pik_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("RDDCorpse",     1, 3,  "RDD_cor_spawns",     "RDD_cor_spawn_mode",     "RDD_cor_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("RDDPikes",      1, 6,  "RDD_pik_spawns",     "RDD_pik_spawn_mode",     "RDD_pik_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("RDDHanging",    1, 12, "RDD_hng_spawns",     "RDD_hng_spawn_mode",     "RDD_hng_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("INTDHanging",   1, 2,  "INTD_hng_spawns",    "INTD_hng_spawn_mode",    "INTD_hng_no_liquid",    "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("STPikes",       1, 5,  "ST_pik_spawns",      "ST_pik_spawn_mode",      "ST_pik_no_liquid",      "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("W3DRemains",    1, 2,  "W3D_rem_spawns",     "W3D_rem_spawn_mode",     "W3D_rem_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("W3DPikes",      1, 2,  "W3D_pik_spawns",     "W3D_pik_spawn_mode",     "W3D_pik_no_liquid",     "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("HexenHanging",  1, 5,  "Hexen_hng_spawns",   "Hexen_hng_spawn_mode",   "Hexen_hng_no_liquid",   "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("QuakeHanging",  1, 5,  "Quake_hng_spawns",   "Quake_hng_spawn_mode",   "Quake_hng_no_liquid",   "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("HRPikes",       1, 5,  "HR_pik_spawns",      "HR_pik_spawn_mode",      "HR_pik_no_liquid",      "", "", "", minX, maxX, minY, maxY);
+
+		let cvarAutumnPtr = CVar.GetCVar("TEotD_veg_autumn_mode");
+		bool isAutumn = cvarAutumnPtr ? cvarAutumnPtr.GetBool() : false;
+
+		if (isAutumn)
+		{
+			SpawnDecorationsGroup("TEotDGrass", 	2, 2, 		"TEotD_veg_grass_spawns", "TEotD_veg_grass_spawn_mode", "TEotD_veg_grass_no_liquid", "TEotD_veg_grass_enable_scale", "TEotD_veg_grass_min_scale", "TEotD_veg_grass_max_scale", minX, maxX, minY, maxY);
+			SpawnDecorationsGroup("TEotDTree", 		8, 14, 	"TEotD_veg_tree_spawns", "TEotD_veg_tree_spawn_mode", "TEotD_veg_tree_no_liquid", "TEotD_veg_tree_enable_scale", "TEotD_veg_tree_min_scale",  "TEotD_veg_tree_max_scale",  minX, maxX, minY, maxY);
+		}
+		else
+		{
+			SpawnDecorationsGroup("TEotDGrass",	1, 1, 	"TEotD_veg_grass_spawns", "TEotD_veg_grass_spawn_mode", "TEotD_veg_grass_no_liquid", "TEotD_veg_grass_enable_scale", "TEotD_veg_grass_min_scale", "TEotD_veg_grass_max_scale", minX, maxX, minY, maxY);
+			SpawnDecorationsGroup("TEotDTree",	1, 7, 	"TEotD_veg_tree_spawns", "TEotD_veg_tree_spawn_mode", "TEotD_veg_tree_no_liquid", "TEotD_veg_tree_enable_scale", "TEotD_veg_tree_min_scale",  "TEotD_veg_tree_max_scale",  minX, maxX, minY, maxY);
+		}	
+		SpawnDecorationsGroup("HexenDeadTree", 	1, 2, "Hexen_veg_dtree_spawns", "Hexen_veg_dtree_spawn_mode", "Hexen_veg_dtree_no_liquid", "Hexen_veg_dtree_enable_scale", "Hexen_veg_dtree_min_scale", "Hexen_veg_dtree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("HexenSwampTree", 1, 5, "Hexen_veg_stree_spawns", "Hexen_veg_stree_spawn_mode", "Hexen_veg_stree_no_liquid", "Hexen_veg_stree_enable_scale", "Hexen_veg_stree_min_scale", "Hexen_veg_stree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("StrifeTree", 	1, 2, "Strife_veg_tree_spawns", "Strife_veg_tree_spawn_mode", "Strife_veg_tree_no_liquid", "Strife_veg_tree_enable_scale", "Strife_veg_tree_min_scale", "Strife_veg_tree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("StrifeBush", 	1, 3, "Strife_veg_bush_spawns", "Strife_veg_bush_spawn_mode", "Strife_veg_bush_no_liquid", "Strife_veg_bush_enable_scale", "Strife_veg_bush_min_scale", "Strife_veg_bush_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("OSJCBush", 		1, 6, "OSJC_veg_bush_spawns", "OSJC_veg_bush_spawn_mode", "OSJC_veg_bush_no_liquid", "OSJC_veg_bush_enable_scale", "OSJC_veg_bush_min_scale", "OSJC_veg_bush_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("BloaxHellTree", 	1, 7, "Bloax_veg_htree_spawns", "Bloax_veg_htree_spawn_mode", "Bloax_veg_htree_no_liquid", "Bloax_veg_htree_enable_scale", "Bloax_veg_htree_min_scale", "Bloax_veg_htree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("BloaxFleshTree", 1, 3, "Bloax_veg_ftree_spawns", "Bloax_veg_ftree_spawn_mode", "Bloax_veg_ftree_no_liquid", "Bloax_veg_ftree_enable_scale", "Bloax_veg_ftree_min_scale", "Bloax_veg_ftree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AshesTree",		1, 7, 	"Ashes_veg_tree_spawns", "Ashes_veg_tree_spawn_mode", "Ashes_veg_tree_no_liquid", "Ashes_veg_tree_enable_scale", "Ashes_veg_tree_min_scale", "Ashes_veg_tree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AZTree",			1, 3, 	"AZ_veg_tree_spawns", "AZ_veg_tree_spawn_mode", "AZ_veg_tree_no_liquid", "AZ_veg_tree_enable_scale", "AZ_veg_tree_min_scale", "AZ_veg_tree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DFSnowyTree", 		1, 6, "DF_veg_stree_spawns", "DF_veg_stree_spawn_mode", "DF_veg_stree_no_liquid", "DF_veg_stree_enable_scale", "DF_veg_stree_min_scale", "DF_veg_stree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("Hexen64AutumnTree", 	1, 4, "Hexen64_veg_atree_spawns", "Hexen64_veg_atree_spawn_mode", "Hexen64_veg_atree_no_liquid", "Hexen64_veg_atree_enable_scale", "Hexen64_veg_atree_min_scale", "Hexen64_veg_atree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("NDBush", 			1, 2, "ND_veg_bush_spawns", "ND_veg_bush_spawn_mode", "ND_veg_bush_no_liquid", "ND_veg_bush_enable_scale", "ND_veg_bush_min_scale", "ND_veg_bush_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("NDTree", 			1, 2, "ND_veg_tree_spawns", "ND_veg_tree_spawn_mode", "ND_veg_tree_no_liquid", "ND_veg_tree_enable_scale", "ND_veg_tree_min_scale", "ND_veg_tree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("NDSnowyTree", 		1, 2, "ND_veg_stree_spawns", "ND_veg_stree_spawn_mode", "ND_veg_stree_no_liquid", "ND_veg_stree_enable_scale", "ND_veg_stree_min_scale", "ND_veg_stree_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("NDPalm", 			1, 3, "ND_veg_palm_spawns", "ND_veg_palm_spawn_mode", "ND_veg_palm_no_liquid", "ND_veg_palm_enable_scale", "ND_veg_palm_min_scale", "ND_veg_palm_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("SnuffedGrass", 	1, 	2, "Snuffed_veg_grass_spawns", "Snuffed_veg_grass_spawn_mode", "Snuffed_veg_grass_no_liquid", "Snuffed_veg_grass_enable_scale", "Snuffed_veg_grass_min_scale", "Snuffed_veg_grass_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("SnuffedBush", 	1, 	2, "Snuffed_veg_bush_spawns", "Snuffed_veg_bush_spawn_mode", "Snuffed_veg_bush_no_liquid", "Snuffed_veg_bush_enable_scale", "Snuffed_veg_bush_min_scale", "Snuffed_veg_bush_max_scale",  minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("SnuffedTree", 	1, 4, "Snuffed_veg_tree_spawns", "Snuffed_veg_tree_spawn_mode", "Snuffed_veg_tree_no_liquid", "Snuffed_veg_tree_enable_scale", "Snuffed_veg_tree_min_scale", "Snuffed_veg_tree_max_scale",  minX, maxX, minY, maxY);
+			
+		SpawnDecorationsGroup("HacXFlower", 	1, 5, 	"HacX_flo_spawns", "HacX_flo_spawn_mode", "HacX_flo_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTSmallMushroom", 	1, 5, "CT_smus_spawns", "CT_smus_spawn_mode", "CT_smus_no_liquid", "CT_smus_enable_scale", "CT_smus_min_scale", "CT_smus_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTMediumMushroom", 1, 5, "CT_mmus_spawns", "CT_mmus_spawn_mode", "CT_mmus_no_liquid", "CT_mmus_enable_scale", "CT_mmus_min_scale", "CT_mmus_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTBigMushroom", 	1, 5, "CT_bmus_spawns", "CT_bmus_spawn_mode", "CT_bmus_no_liquid", "CT_bmus_enable_scale", "CT_bmus_min_scale", "CT_bmus_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTGiantMushroom", 	1, 5, "CT_gmus_spawns", "CT_gmus_spawn_mode", "CT_gmus_no_liquid", "CT_gmus_enable_scale", "CT_gmus_min_scale", "CT_gmus_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("TAT2Pumpkin", 	1, 4, 	"TAT2_pum_total_spawns", "TAT2_pum_spawn_mode", "TAT2_pum_no_liquid", "TAT2_pum_enable_scale", "TAT2_pum_min_scale", "TAT2_pum_max_scale", minX, maxX, minY, maxY);
+		
+		SpawnDecorationsGroup("OotWBottle", 	1, 18, 	"OotW_bot_spawns", "OotW_bot_spawn_mode", "OotW_bot_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AshesBottle", 	1, 8, 	"Ashes_bot_spawns", "Ashes_bot_spawn_mode", "Ashes_bot_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("AshesTrash", 	1, 7, 	"Ashes_trh_spawns", "Ashes_trh_spawn_mode", "Ashes_trh_no_liquid", "", "", "", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("HexenPottery", 	1, 6, 	"Hexen_pot_spawns", "Hexen_pot_spawn_mode", "Hexen_pot_no_liquid", "Hexen_pot_enable_scale", "Hexen_pot_min_scale", "Hexen_pot_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("NDStoneHead", 	1, 5, 	"ND_sto_spawns", "ND_sto_spawn_mode", "ND_sto_no_liquid", "ND_sto_enable_scale", "ND_sto_min_scale", "ND_sto_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DoomBetaGrowth",	1, 2, 	"Doom_Beta_gro_spawns", "Doom_Beta_gro_spawn_mode", "Doom_Beta_gro_no_liquid", "Doom_Beta_gro_enable_scale", "Doom_Beta_gro_min_scale", "Doom_Beta_gro_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTCactus", 		1, 4, 	"CT_cac_spawns", "CT_cac_spawn_mode", "CT_cac_no_liquid", "CT_cac_enable_scale", "CT_cac_min_scale", "CT_cac_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTFloorCrystal", 	1, 6, "CT_fcry_spawns", "CT_fcry_spawn_mode", "CT_fcry_no_liquid", "CT_fcry_enable_scale", "CT_fcry_min_scale", "CT_fcry_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTHangingCrystal", 	1, 6, "CT_hcry_spawns", "CT_hcry_spawn_mode", "CT_hcry_no_liquid", "CT_hcry_enable_scale", "CT_hcry_min_scale", "CT_hcry_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DN3DTrashcan", 	1, 2, "DN3D_trc_spawns", 	"DN3D_trc_spawn_mode", 	"DN3D_trc_no_liquid", 	"DN3D_trc_enable_scale", 	"DN3D_trc_min_scale", 	"DN3D_trc_max_scale",     minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("NDJunk", 		1, 2, "ND_jun_spawns", 	"ND_jun_spawn_mode", 	"ND_jun_no_liquid", 	"ND_jun_enable_scale", 	"ND_jun_min_scale", 	"ND_jun_max_scale", 	minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("KDiZDoomRock", 	1, 3, "KDiZDoom_roc_spawns", 	"KDiZDoom_roc_spawn_mode", "KDiZDoom_roc_no_liquid", "KDiZDoom_roc_enable_scale", "KDiZDoom_roc_min_scale", "KDiZDoom_roc_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTGrayRock", 	1, 3, "CT_groc_spawns", 	"CT_groc_spawn_mode", 	"CT_groc_no_liquid", 	"CT_groc_enable_scale", 	"CT_groc_min_scale", 	"CT_groc_max_scale", 	minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTBrownRock", 	1, 3, "CT_broc_spawns", 	"CT_broc_spawn_mode", 	"CT_broc_no_liquid", 	"CT_broc_enable_scale", 	"CT_broc_min_scale", 	"CT_broc_max_scale", 	minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("CTBlackRock", 	1, 3, "CT_kroc_spawns", 	"CT_kroc_spawn_mode", 	"CT_kroc_no_liquid", 	"CT_kroc_enable_scale", 	"CT_kroc_min_scale", 	"CT_kroc_max_scale", 	minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DN3DPipe", 		1, 5, "DN3D_pip_spawns", 	"DN3D_pip_spawn_mode", 	"DN3D_pip_no_liquid", 	"DN3D_pip_enable_scale", 	"DN3D_pip_min_scale", 	"DN3D_pip_max_scale", 	minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("PSXDoomChains", 	1, 2, "PSXDoom_cha_spawns",	"PSXDoom_cha_spawn_mode", "PSXDoom_cha_no_liquid", "PSXDoom_cha_enable_scale", "PSXDoom_cha_min_scale", "PSXDoom_cha_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("DoomFire", 		1, 1, "Doom_fir_spawns",	"Doom_fir_spawn_mode", 	"Doom_fir_no_liquid", 	"Doom_fir_enable_scale", 	"Doom_fir_min_scale", 	"Doom_fir_max_scale", 	minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("SOBGift", 		1, 4, "SOB_orn_gift_spawns",	"SOB_orn_gift_spawn_mode", "SOB_orn_gift_no_liquid", "SOB_orn_gift_enable_scale", "SOB_orn_gift_min_scale", "SOB_orn_gift_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("SOBBall", 		1, 4, "SOB_orn_ball_spawns",	"SOB_orn_ball_spawn_mode", "SOB_orn_ball_no_liquid", "SOB_orn_ball_enable_scale", "SOB_orn_ball_min_scale", "SOB_orn_ball_max_scale", minX, maxX, minY, maxY);
+		SpawnDecorationsGroup("ztiFog", 		1, 2, "zti_fog_spawns",			"zti_fog_spawn_mode", "zti_fog_no_liquid", "zti_fog_enable_scale", "zti_fog_min_scale", "zti_fog_max_scale", minX, maxX, minY, maxY);
+	}
+	
+	// Universal liquid sector checker
+	private bool IsLiquidTexture(TextureID tex)
+	{
+		if (!tex.Exists()) return false;
+		
+		string texName = TexMan.GetName(tex);
+		texName.MakeUpper(); 
+		
+		if (
+			texName.IndexOf("WATER") 	!= -1 	|| 
+			texName.IndexOf("LAVA") 	!= -1 	|| 
+			texName.IndexOf("NUKA") 	!= -1 	|| 
+			texName.IndexOf("SLIME") 	!= -1	|| 
+			texName.IndexOf("BLOOD") 	!= -1	|| 
+			texName.IndexOf("POOL") 	!= -1	|| 
+			texName.IndexOf("SFLUID") 	!= -1	|| 
+			texName.IndexOf("X_SLIME") 	!= -1	|| 
+			texName.IndexOf("NUKAGE") 	!= -1	||
+			texName.IndexOf("FWATER") 	!= -1	||
+			texName.IndexOf("MAGMA")	!= -1	||
+			texName.IndexOf("RIVER") 	!= -1 	||
+			texName.IndexOf("FIREL") 	!= -1  	||
+			texName.IndexOf("HWATR") 	!= -1  	||
+			texName.IndexOf("VWATR") 	!= -1  	||
+			texName.IndexOf("FLAVA") 	!= -1
+			)   
+			{
+				return true;
+			}
+				
+		return false;
+	}
+	
+    // Universal group decor generation method with dynamic area density scaling
+	private void SpawnDecorationsGroup(string classPrefix, int minIdx, int maxIdx, string cvarCount, string cvarSpawnMode, string cvarNoLiquid, string cvarScaleEnable, string cvarScaleMin, string cvarScaleMax, double minX, double maxX, double minY, double maxY)
+    {
+        let cvarCountPtr = CVar.GetCVar(cvarCount);
+        if (!cvarCountPtr || cvarCountPtr.GetInt() <= 0) return;
+        int baseSpawnCount = cvarCountPtr.GetInt();
+        
+        // Calculate map dimensions and total bounding box area
+        double mapWidth = maxX - minX;
+        double mapHeight = maxY - minY;
+        double mapArea = mapWidth * mapHeight;
+        
+        // Fallback protection against zero-area maps or potential errors
+        if (mapArea <= 0) mapArea = 1.0; 
+
+        // Set a reference area, If the current map is larger, spawns will scale up; if smaller, they scale down
+        double referenceArea = 4096.0 * 4096.0;
+        
+        // Calculate the density scaling multiplier based on map size
+        double areaMultiplier = mapArea / referenceArea;
+        
+        // Safety clamp: prevent performance drops on massive maps (caps at 10x max, 0.1x min)
+        if (areaMultiplier > 10.0) areaMultiplier = 10.0;
+        if (areaMultiplier < 0.1)  areaMultiplier = 0.1;
+
+        // Final calculated spawn attempts adjusted for this specific level's size
+        int totalSpawnAttempts = int(baseSpawnCount * areaMultiplier);
+		
+		if (baseSpawnCount > 1000 && totalSpawnAttempts < baseSpawnCount * 2)
+        {
+            totalSpawnAttempts = baseSpawnCount * 2;
+        }
+        
+        let cvarModePtr = CVar.GetCVar(cvarSpawnMode);
+        int spawnMode = cvarModePtr ? cvarModePtr.GetInt() : 0;
+    
+        let cvarLiqPtr = CVar.GetCVar(cvarNoLiquid);
+        bool noLiquid = cvarLiqPtr ? cvarLiqPtr.GetBool() : false;
+        
+        bool enableScale = false;
+        double minScale = 1.0;
+        double maxScale = 1.0;
+        
+        if (cvarScaleEnable != "")
+        {
+            let cvarScaleEnablePtr = CVar.GetCVar(cvarScaleEnable);
+            let cvarScaleMinPtr = CVar.GetCVar(cvarScaleMin);
+            let cvarScaleMaxPtr = CVar.GetCVar(cvarScaleMax);
+            
+            if (cvarScaleEnablePtr) enableScale = cvarScaleEnablePtr.GetBool();
+            if (cvarScaleMinPtr) minScale = cvarScaleMinPtr.GetFloat();
+            if (cvarScaleMaxPtr) maxScale = cvarScaleMaxPtr.GetFloat();
+        }
+		
+		int successfulSpawns = 0;
+
+        for (int j = 0; j < totalSpawnAttempts * 3; j++)
+        {
+            if (successfulSpawns >= totalSpawnAttempts) break;
+
+			double hungingDistance = 100.0;
+			if (classPrefix == "SOBBall") hungingDistance = 20.0;
+			double decorDistance = 10.0;
+            double randomX = FRandom[Decorizator](minX, maxX);
+            double randomY = FRandom[Decorizator](minY, maxY);
+            Vector2 checkPos = (randomX, randomY);
+            
+            Sector sec = level.PointInSector(checkPos);
+            if (!sec) continue;
+			
+			if (spawnMode == 1 && sec.GetTexture(Sector.ceiling) != skyflatnum) continue;
+            if (spawnMode == 2 && sec.GetTexture(Sector.ceiling) == skyflatnum) continue;
+			
+			if (noLiquid && IsLiquidTexture(sec.GetTexture(Sector.floor))) continue;
+
+            double floorZ = sec.FloorPlane.ZAtPoint(checkPos);
+			
+			if (classPrefix == "DoomHanging" || classPrefix == "AshesHanging" || classPrefix == "CTHangingCrystal" || classPrefix == "RDDHanging" || classPrefix == "INTDHanging" || classPrefix == "HexenHanging" || classPrefix == "QuakeHanging" || classPrefix == "PSXDoomChains" || classPrefix == "SOBBall")
+            {
+                double ceilingZ = sec.CeilingPlane.ZAtPoint(checkPos);
+                if ((ceilingZ - floorZ) <= hungingDistance) continue;
+            }
+
+			if (classPrefix != "DoomHanging" && classPrefix != "AshesHanging" && classPrefix != "CTHangingCrystal" && classPrefix != "RDDHanging" && classPrefix != "INTDHanging" && classPrefix != "HexenHanging" && classPrefix != "QuakeHanging"  && classPrefix != "PSXDoomChains" && classPrefix != "SOBBall" && classPrefix != "ztiFog" && sec.damageAmount > 0) continue;
+
+            if (sec.GetTexture(Sector.floor) == skyflatnum) continue;
+			
+            if (!level.IsPointInLevel((randomX, randomY, floorZ))) continue;
+			if (IsTooClose(checkPos, decorDistance)) continue;
+            
+            string finalClass = String.Format("%s%d", classPrefix, Random[Decorizator](minIdx, maxIdx));
+            
+			Actor deco = Actor.Spawn(finalClass, (randomX, randomY, floorZ));
+
+			if (deco)
+			{
+				if (deco is "DecorizatorActorHanging")
+				{
+					double ceilingZ = sec.CeilingPlane.ZAtPoint(checkPos);
+					deco.SetZ(ceilingZ - deco.Height);
+				}
+				
+				if (deco is "DecorizatorActorFlying")
+				{
+					double ceilingZ = sec.CeilingPlane.ZAtPoint(checkPos);
+					double minZ = floorZ;
+					double maxZ = Max(minZ, ceilingZ - 5.0); 
+					deco.SetZ(FRandom[Decorizator](minZ, maxZ));
+					let cvAlpha = CVar.GetCVar("zti_fog_alpha");
+					if (cvAlpha) deco.Alpha = cvAlpha.GetFloat();
+				}
+
+				if (enableScale)
+				{
+					double randomScale = FRandom[Decorizator](minScale, maxScale);
+					deco.Scale = (randomScale, randomScale);
+				}
+                successfulSpawns++;
+			}
+        }
+    }
+}
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================

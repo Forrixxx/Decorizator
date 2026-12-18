@@ -1,0 +1,788 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+OptionValue "DecorizatorSpawnLocation"
+{
+    0, "Everywhere"
+    1, "Outdoors"
+    2, "Indoors"
+}
+
+OptionMenu "DecorizatorMainMenu"
+{
+    Title "Decorizator Categories"
+	
+	Option "Clear Original Decorations?", "dec_clear_decorations", "OnOff" 
+	StaticText ""
+	Submenu "Gore", "DecorizatorGoreCategoryMenu"
+	Submenu "Vegetation", "DecorizatorVegetationCategoryMenu"
+	Submenu "Holidays", "DecorizatorHolidaysCategoryMenu"
+	Submenu "Other", "DecorizatorOtherCategoryMenu"
+	
+	StaticText ""
+	Command "Reset All Settings to Default", "resetcvar dec_clear_decorations; resetcvar Doom_cor_spawns; resetcvar Doom_cor_spawn_mode; resetcvar Doom_cor_no_liquid; resetcvar Ashes_cor_spawns; resetcvar Ashes_cor_spawn_mode; resetcvar Ashes_cor_no_liquid; resetcvar Doom_rem_spawns; resetcvar Doom_rem_spawn_mode; resetcvar Doom_rem_no_liquid; resetcvar RotK_rem_spawns; resetcvar RotK_rem_spawn_mode; resetcvar RotK_rem_no_liquid; resetcvar KDiZDoom_rem_spawns; resetcvar KDiZDoom_rem_spawn_mode; resetcvar KDiZDoom_rem_no_liquid; resetcvar Doom_pik_spawns; resetcvar Doom_pik_spawn_mode; resetcvar Doom_pik_no_liquid; resetcvar Ashes_pik_spawns; resetcvar Ashes_pik_spawn_mode; resetcvar Ashes_pik_no_liquid; resetcvar Doom_hng_spawns; resetcvar Doom_hng_spawn_mode; resetcvar Doom_hng_no_liquid; resetcvar Ashes_hng_spawns; resetcvar Ashes_hng_spawn_mode; resetcvar Ashes_hng_no_liquid; resetcvar SC_bone_spawns; resetcvar SC_bone_spawn_mode; resetcvar SC_bone_no_liquid; resetcvar AGD_pik_spawns; resetcvar AGD_pik_spawn_mode; resetcvar AGD_pik_no_liquid; resetcvar RDD_cor_spawns; resetcvar RDD_cor_spawn_mode; resetcvar RDD_cor_no_liquid; resetcvar RDD_pik_spawns; resetcvar RDD_pik_spawn_mode; resetcvar RDD_pik_no_liquid; resetcvar RDD_hng_spawns; resetcvar RDD_hng_spawn_mode; resetcvar RDD_hng_no_liquid; resetcvar INTD_hng_spawns; resetcvar INTD_hng_spawn_mode; resetcvar INTD_hng_no_liquid; resetcvar ST_pik_spawns; resetcvar ST_pik_spawn_mode; resetcvar ST_pik_no_liquid; resetcvar W3D_rem_spawns; resetcvar W3D_rem_spawn_mode; resetcvar W3D_rem_no_liquid; resetcvar W3D_pik_spawns; resetcvar W3D_pik_spawn_mode; resetcvar W3D_pik_no_liquid; resetcvar Hexen_hng_spawns; resetcvar Hexen_hng_spawn_mode; resetcvar Hexen_hng_no_liquid; resetcvar Quake_hng_spawns; resetcvar Quake_hng_spawn_mode; resetcvar Quake_hng_no_liquid; resetcvar HR_pik_spawns; resetcvar HR_pik_spawn_mode; resetcvar HR_pik_no_liquid; resetcvar TEotD_veg_grass_spawns; resetcvar TEotD_veg_grass_enable_scale; resetcvar TEotD_veg_grass_min_scale; resetcvar TEotD_veg_grass_max_scale; resetcvar TEotD_veg_grass_spawn_mode; resetcvar TEotD_veg_grass_no_liquid; resetcvar TEotD_veg_tree_spawns; resetcvar TEotD_veg_tree_enable_scale; resetcvar TEotD_veg_tree_min_scale; resetcvar TEotD_veg_tree_max_scale; resetcvar TEotD_veg_tree_spawn_mode; resetcvar TEotD_veg_tree_no_liquid; resetcvar TEotD_veg_autumn_mode; resetcvar Ashes_veg_tree_spawns; resetcvar Ashes_veg_tree_enable_scale; resetcvar Ashes_veg_tree_min_scale; resetcvar Ashes_veg_tree_max_scale; resetcvar Ashes_veg_tree_spawn_mode; resetcvar Ashes_veg_tree_no_liquid; resetcvar AZ_veg_tree_spawns; resetcvar AZ_veg_tree_enable_scale; resetcvar AZ_veg_tree_min_scale; resetcvar AZ_veg_tree_max_scale; resetcvar AZ_veg_tree_spawn_mode; resetcvar AZ_veg_tree_no_liquid; resetcvar Hexen_veg_dtree_spawns; resetcvar Hexen_veg_dtree_enable_scale; resetcvar Hexen_veg_dtree_min_scale; resetcvar Hexen_veg_dtree_max_scale; resetcvar Hexen_veg_dtree_spawn_mode; resetcvar Hexen_veg_dtree_no_liquid; resetcvar Hexen_veg_stree_spawns; resetcvar Hexen_veg_stree_enable_scale; resetcvar Hexen_veg_stree_min_scale; resetcvar Hexen_veg_stree_max_scale; resetcvar Hexen_veg_stree_spawn_mode; resetcvar Hexen_veg_stree_no_liquid; resetcvar Strife_veg_tree_spawns; resetcvar Strife_veg_tree_enable_scale; resetcvar Strife_veg_tree_min_scale; resetcvar Strife_veg_tree_max_scale; resetcvar Strife_veg_tree_spawn_mode; resetcvar Strife_veg_tree_no_liquid; resetcvar Hexen64_veg_atree_spawns; resetcvar Hexen64_veg_atree_enable_scale; resetcvar Hexen64_veg_atree_min_scale; resetcvar Hexen64_veg_atree_max_scale; resetcvar Hexen64_veg_atree_spawn_mode; resetcvar Hexen64_veg_atree_no_liquid; resetcvar ND_veg_tree_spawns; resetcvar ND_veg_tree_enable_scale; resetcvar ND_veg_tree_min_scale; resetcvar ND_veg_tree_max_scale; resetcvar ND_veg_tree_spawn_mode; resetcvar ND_veg_tree_no_liquid; resetcvar ND_veg_stree_spawns; resetcvar ND_veg_stree_enable_scale; resetcvar ND_veg_stree_min_scale; resetcvar ND_veg_stree_max_scale; resetcvar ND_veg_stree_spawn_mode; resetcvar ND_veg_stree_no_liquid; resetcvar DF_veg_stree_spawns; resetcvar DF_veg_stree_enable_scale; resetcvar DF_veg_stree_min_scale; resetcvar DF_veg_stree_max_scale; resetcvar DF_veg_stree_spawn_mode; resetcvar DF_veg_stree_no_liquid; resetcvar Strife_veg_bush_spawns; resetcvar Strife_veg_bush_enable_scale; resetcvar Strife_veg_bush_min_scale; resetcvar Strife_veg_bush_max_scale; resetcvar Strife_veg_bush_spawn_mode; resetcvar Strife_veg_bush_no_liquid; resetcvar OSJC_veg_bush_spawns; resetcvar OSJC_veg_bush_enable_scale; resetcvar OSJC_veg_bush_min_scale; resetcvar OSJC_veg_bush_max_scale; resetcvar OSJC_veg_bush_spawn_mode; resetcvar OSJC_veg_bush_no_liquid; resetcvar ND_veg_bush_spawns; resetcvar ND_veg_bush_enable_scale; resetcvar ND_veg_bush_min_scale; resetcvar ND_veg_bush_max_scale; resetcvar ND_veg_bush_spawn_mode; resetcvar ND_veg_bush_no_liquid; resetcvar ND_veg_palm_spawns; resetcvar ND_veg_palm_enable_scale; resetcvar ND_veg_palm_min_scale; resetcvar ND_veg_palm_max_scale; resetcvar ND_veg_palm_spawn_mode; resetcvar ND_veg_palm_no_liquid; resetcvar Bloax_veg_htree_spawns; resetcvar Bloax_veg_htree_enable_scale; resetcvar Bloax_veg_htree_min_scale; resetcvar Bloax_veg_htree_max_scale; resetcvar Bloax_veg_htree_spawn_mode; resetcvar Bloax_veg_htree_no_liquid; resetcvar Bloax_veg_ftree_spawns; resetcvar Bloax_veg_ftree_enable_scale; resetcvar Bloax_veg_ftree_min_scale; resetcvar Bloax_veg_ftree_max_scale; resetcvar Bloax_veg_ftree_spawn_mode; resetcvar Bloax_veg_ftree_no_liquid; resetcvar HacX_flo_spawns; resetcvar HacX_flo_spawn_mode; resetcvar HacX_flo_no_liquid; resetcvar TAT2_pum_total_spawns; resetcvar TAT2_pum_enable_scale; resetcvar TAT2_pum_min_scale; resetcvar TAT2_pum_max_scale; resetcvar TAT2_pum_spawn_mode; resetcvar TAT2_pum_no_liquid; resetcvar CT_smus_spawns; resetcvar CT_smus_enable_scale; resetcvar CT_smus_min_scale; resetcvar CT_smus_max_scale; resetcvar CT_smus_spawn_mode; resetcvar CT_smus_no_liquid; resetcvar CT_mmus_spawns; resetcvar CT_mmus_enable_scale; resetcvar CT_mmus_min_scale; resetcvar CT_mmus_max_scale; resetcvar CT_mmus_spawn_mode; resetcvar CT_mmus_no_liquid; resetcvar CT_bmus_spawns; resetcvar CT_bmus_enable_scale; resetcvar CT_bmus_min_scale; resetcvar CT_bmus_max_scale; resetcvar CT_bmus_spawn_mode; resetcvar CT_bmus_no_liquid; resetcvar CT_gmus_spawns; resetcvar CT_gmus_enable_scale; resetcvar CT_gmus_min_scale; resetcvar CT_gmus_max_scale; resetcvar CT_gmus_spawn_mode; resetcvar CT_gmus_no_liquid; resetcvar OotW_bot_spawns; resetcvar OotW_bot_spawn_mode; resetcvar OotW_bot_no_liquid; resetcvar Ashes_bot_spawns; resetcvar Ashes_bot_spawn_mode; resetcvar Ashes_bot_no_liquid; resetcvar Ashes_trh_spawns; resetcvar Ashes_trh_spawn_mode; resetcvar Ashes_trh_no_liquid; resetcvar Hexen_pot_spawns; resetcvar Hexen_pot_enable_scale; resetcvar Hexen_pot_min_scale; resetcvar Hexen_pot_max_scale; resetcvar Hexen_pot_spawn_mode; resetcvar Hexen_pot_no_liquid; resetcvar ND_sto_spawns; resetcvar ND_sto_enable_scale; resetcvar ND_sto_min_scale; resetcvar ND_sto_max_scale; resetcvar ND_sto_spawn_mode; resetcvar ND_sto_no_liquid; resetcvar Doom_Beta_gro_spawns; resetcvar Doom_Beta_gro_enable_scale; resetcvar Doom_Beta_gro_min_scale; resetcvar Doom_Beta_gro_max_scale; resetcvar Doom_Beta_gro_spawn_mode; resetcvar Doom_Beta_gro_no_liquid; resetcvar CT_cac_spawns; resetcvar CT_cac_enable_scale; resetcvar CT_cac_min_scale; resetcvar CT_cac_max_scale; resetcvar CT_cac_spawn_mode; resetcvar CT_cac_no_liquid; resetcvar CT_fcry_spawns; resetcvar CT_fcry_enable_scale; resetcvar CT_fcry_min_scale; resetcvar CT_fcry_max_scale; resetcvar CT_fcry_spawn_mode; resetcvar CT_fcry_no_liquid; resetcvar CT_hcry_spawns; resetcvar CT_hcry_enable_scale; resetcvar CT_hcry_min_scale; resetcvar CT_hcry_max_scale; resetcvar CT_hcry_spawn_mode; resetcvar CT_hcry_no_liquid; resetcvar DN3D_trc_spawns; resetcvar DN3D_trc_enable_scale; resetcvar DN3D_trc_min_scale; resetcvar DN3D_trc_max_scale; resetcvar DN3D_trc_spawn_mode; resetcvar DN3D_trc_no_liquid; resetcvar ND_jun_spawns; resetcvar ND_jun_enable_scale; resetcvar ND_jun_min_scale; resetcvar ND_jun_max_scale; resetcvar ND_jun_spawn_mode; resetcvar ND_jun_no_liquid; resetcvar KDiZDoom_roc_spawns; resetcvar KDiZDoom_roc_enable_scale; resetcvar KDiZDoom_roc_min_scale; resetcvar KDiZDoom_roc_max_scale; resetcvar KDiZDoom_roc_spawn_mode; resetcvar KDiZDoom_roc_no_liquid; resetcvar CT_groc_spawns; resetcvar CT_groc_enable_scale; resetcvar CT_groc_min_scale; resetcvar CT_groc_max_scale; resetcvar CT_groc_spawn_mode; resetcvar CT_groc_no_liquid; resetcvar CT_broc_spawns; resetcvar CT_broc_enable_scale; resetcvar CT_broc_min_scale; resetcvar CT_broc_max_scale; resetcvar CT_broc_spawn_mode; resetcvar CT_broc_no_liquid; resetcvar CT_kroc_spawns; resetcvar CT_kroc_enable_scale; resetcvar CT_kroc_min_scale; resetcvar CT_kroc_max_scale; resetcvar CT_kroc_spawn_mode; resetcvar CT_kroc_no_liquid; resetcvar DN3D_pip_spawns; resetcvar DN3D_pip_enable_scale; resetcvar DN3D_pip_min_scale; resetcvar DN3D_pip_max_scale; resetcvar DN3D_pip_spawn_mode; resetcvar DN3D_pip_no_liquid; resetcvar PSXDoom_cha_spawns; resetcvar PSXDoom_cha_enable_scale; resetcvar PSXDoom_cha_min_scale; resetcvar PSXDoom_cha_max_scale; resetcvar PSXDoom_cha_spawn_mode; resetcvar PSXDoom_cha_no_liquid; resetcvar Doom_fir_spawns; resetcvar Doom_fir_enable_scale; resetcvar Doom_fir_min_scale; resetcvar Doom_fir_max_scale; resetcvar Doom_fir_spawn_mode; resetcvar Doom_fir_no_liquid; resetcvar Snuffed_veg_grass_spawns; resetcvar Snuffed_veg_grass_enable_scale; resetcvar Snuffed_veg_grass_min_scale; resetcvar Snuffed_veg_grass_max_scale; resetcvar Snuffed_veg_grass_spawn_mode; resetcvar Snuffed_veg_grass_no_liquid; resetcvar Snuffed_veg_bush_spawns; resetcvar Snuffed_veg_bush_enable_scale; resetcvar Snuffed_veg_bush_min_scale; resetcvar Snuffed_veg_bush_max_scale; resetcvar Snuffed_veg_bush_spawn_mode; resetcvar Snuffed_veg_bush_no_liquid; resetcvar Snuffed_veg_tree_spawns; resetcvar Snuffed_veg_tree_enable_scale; resetcvar Snuffed_veg_tree_min_scale; resetcvar Snuffed_veg_tree_max_scale; resetcvar Snuffed_veg_tree_spawn_mode; resetcvar Snuffed_veg_tree_no_liquid; resetcvar SOB_orn_gift_spawns; resetcvar SOB_orn_gift_enable_scale; resetcvar SOB_orn_gift_min_scale; resetcvar SOB_orn_gift_max_scale; resetcvar SOB_orn_gift_spawn_mode; resetcvar SOB_orn_gift_no_liquid; resetcvar SOB_orn_ball_spawns; resetcvar SOB_orn_ball_enable_scale; resetcvar SOB_orn_ball_min_scale; resetcvar SOB_orn_ball_max_scale; resetcvar SOB_orn_ball_spawn_mode; resetcvar SOB_orn_ball_no_liquid; resetcvar zti_fog_spawns; resetcvar zti_fog_spawn_mode; resetcvar zti_fog_no_liquid; resetcvar zti_fog_enable_scale; resetcvar zti_fog_min_scale; resetcvar zti_fog_max_scale; resetcvar zti_fog_alpha"
+
+	StaticText ""
+	StaticText "Attention! Changes apply only after restart or next level"
+	StaticText ""
+	StaticText "Current version of mod: 09/11/26"
+}
+
+OptionMenu "DecorizatorGoreCategoryMenu"
+{
+    Title "Gore Categories"
+    
+    Submenu "Gore (Doom)", "DecorizatorDoomGoreMenu"
+	Submenu "Gore (AltGibDeaths)", "DecorizatorAGDGoreMenu"
+    Submenu "Gore (Romero's Doom Dump)", "DecorizatorRDDGoreMenu"
+    Submenu "Gore (ItsNatureToDie)", "DecorizatorINTDGoreMenu"
+    Submenu "Gore (Skulltag)", "DecorizatorSTGoreMenu"
+	Submenu "Gore (Knee-Deep in ZDoom)", "DecorizatorKDiZDoomGoreMenu"
+    Submenu "Gore (Ashes 2063)", "DecorizatorAshesGoreMenu"
+    Submenu "Gore (ShadowCaster)", "DecorizatorSCGoreMenu"
+	Submenu "Gore (Wolfenstein 3D)", "DecorizatorW3DGoreMenu"
+    Submenu "Gore (Hexen)", "DecorizatorHexenGoreMenu"
+    Submenu "Gore (Quake)", "DecorizatorQuakeGoreMenu"
+    Submenu "Gore (Hellraiser)", "DecorizatorHRGoreMenu"
+    Submenu "Gore (Return of the King)", "DecorizatorRotKGoreMenu"
+}
+
+OptionMenu "DecorizatorVegetationCategoryMenu"
+{
+    Title "Vegetation Categories"
+    
+    Submenu "Vegetation (The Economy of the Dead)", "DecorizatorTEotDVegetationMenu"
+    Submenu "Vegetation (Ashes 2063)", "DecorizatorAshesVegetationMenu"
+    Submenu "Vegetation (Auger;Zenith)", "DecorizatorAZVegetationMenu"
+    Submenu "Vegetation (Daggerfall)", "DecorizatorDFVegetationMenu"
+    Submenu "Vegetation (Hexen)", "DecorizatorHexenVegetationMenu"
+    Submenu "Vegetation (Hexen 64)", "DecorizatorHexen64VegetationMenu"
+    Submenu "Vegetation (Necrodome)", "DecorizatorNDVegetationMenu"
+    Submenu "Vegetation (Strife)", "DecorizatorStrifeVegetationMenu"
+    Submenu "Vegetation (OSJC)", "DecorizatorOSJCVegetationMenu"
+    Submenu "Vegetation (Bloax)", "DecorizatorBloaxVegetationMenu"
+	Submenu "Vegetation (Snuffed)", "DecorizatorSnuffedVegetationMenu"
+	Submenu "Flowers (HacX)", "DecorizatorHacXFlowersMenu"
+	Submenu "Cactuses (Captain Toenail)", "DecorizatorCTCactusesMenu"
+	Submenu "Mushrooms (Captain Toenail)", "DecorizatorCTMushroomsMenu"
+	Submenu "Pumpkins (Trick and Tear 2)", "DecorizatorTaT2PumpkinMenu"
+	Submenu "Hell Growth (Doom (Beta))", "DecorizatorDoomBetaHellGrowthMenu"
+}
+
+OptionMenu "DecorizatorHolidaysCategoryMenu"
+{
+    Title "Holidays Categories"
+    
+    Submenu "[Halloween] Vegatation (The Economy of the Dead)", "DecorizatorTEotDVegetationMenu"
+	Submenu "[Halloween] Vegetation (Hexen 64)", "DecorizatorHexen64VegetationMenu"
+	Submenu "[Halloween] Pumpkins (Trick and Tear 2)", "DecorizatorTaT2PumpkinMenu"
+	Submenu "[Christmas] Vegetation (Necrodome)", "DecorizatorNDVegetationMenu"
+	Submenu "[Christmas] Vegetation (Daggerfall)", "DecorizatorDFVegetationMenu"
+	Submenu "[Christmas] Ornamentation (Santa's Outback Bender)", "DecorizatorSOBOrnamentationMenu"
+}
+
+OptionMenu "DecorizatorOtherCategoryMenu"
+{
+    Title "Other Categories"
+    
+    Submenu "Bottles (Outposts of the Wasteland)", "DecorizatorOotWBottlesMenu"
+    Submenu "Bottles (Ashes 2063)", "DecorizatorAshesBottlesMenu"
+    Submenu "Trash (Ashes 2063)", "DecorizatorAshesTrashMenu"
+    Submenu "Trashcans (Duke Nukem 3D)", "DecorizatorDN3DTrashcansMenu"
+    Submenu "Junk (Necrodome)", "DecorizatorNDJunkMenu"
+    Submenu "Pottery (Hexen)", "DecorizatorHexenPotteryMenu"
+    Submenu "Stone Heads (Necrodome)", "DecorizatorNecrodomeStoneHeadsMenu"
+    Submenu "Rocks (Knee-Deep in ZDoom)", "DecorizatorKDiZDoomRocksMenu"
+    Submenu "Rocks (Captain Toenail)", "DecorizatorCTRocksMenu"
+    Submenu "Pipes (Duke Nukem 3D)", "DecorizatorDN3DPipesMenu"
+    Submenu "Crystals (Captain Toenail)", "DecorizatorCTCrystalsMenu"
+	Submenu "Chains (PSX Doom)", "DecorizatorPSXDoomChainsMenu"
+    Submenu "Fire (Doom)", "DecorizatorDoomFireMenu"
+	Submenu "Ornamentation (Santa's Outback Bender)", "DecorizatorSOBOrnamentationMenu"
+	Submenu "Fog (zrrion the insect)", "DecorizatorFogMenu"
+}
+
+OptionMenu "DecorizatorDoomGoreMenu"
+{
+    Title "Gore (Doom) Settings"
+    
+    Slider "Corpses Count: ", "Doom_cor_spawns", 0, 6000, 5, 0
+	Option "Spawn Location: ", "Doom_cor_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Doom_cor_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Remains Count: ", "Doom_rem_spawns", 0, 6000, 5, 0
+	Option "Spawn Location: ", "Doom_rem_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Doom_rem_no_liquid", "OnOff"
+	
+	StaticText ""
+    
+    Slider "Pikes Count: ", "Doom_pik_spawns", 0, 6000, 5, 0
+	Option "Spawn Location: ", "Doom_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Doom_pik_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Hangings Count: ", "Doom_hng_spawns", 0, 6000, 5, 0
+	Option "Spawn Location: ", "Doom_hng_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Doom_hng_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorRotKGoreMenu"
+{
+    Title "Gore (Return of the King) Settings"
+    
+    Slider "Remains Count: ", "RotK_rem_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "RotK_rem_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "RotK_rem_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorKDiZDoomGoreMenu"
+{
+    Title "Gore (Knee-Deep in ZDoom) Settings"
+    
+    Slider "Remains Count: ", "KDiZDoom_rem_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "KDiZDoom_rem_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "KDiZDoom_rem_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorSCGoreMenu"
+{
+    Title "Gore (ShadowCaster) Settings"
+    
+    Slider "Bone Piles Count: ", "SC_bone_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "SC_bone_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "SC_bone_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorAshesGoreMenu"
+{
+    Title "Gore (Ashes 2063) Settings"
+    
+    Slider "Corpses Count: ", "Ashes_cor_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Ashes_cor_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Ashes_cor_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Pikes Count: ", "Ashes_pik_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Ashes_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Ashes_pik_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Hangings Count: ", "Ashes_hng_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Ashes_hng_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Ashes_hng_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorAGDGoreMenu"
+{
+    Title "Gore (AltGibDeaths) Settings"
+    
+    Slider "Pikes Count: ", "AGD_pik_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "AGD_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "AGD_pik_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorRDDGoreMenu"
+{
+    Title "Gore (Romero's Doom Dump) Settings"
+    
+    Slider "Corpses Count: ", "RDD_cor_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "RDD_cor_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "RDD_cor_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Pikes Count: ", "RDD_pik_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "RDD_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "RDD_pik_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Hangings Count: ", "RDD_hng_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "RDD_hng_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "RDD_hng_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorINTDGoreMenu"
+{
+    Title "Gore (ItsNatureToDie) Settings"
+    
+    Slider "Hangings Count: ", "INTD_hng_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "INTD_hng_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "INTD_hng_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorSTGoreMenu"
+{
+    Title "Gore (Skulltag) Settings"
+    
+    Slider "Pikes Count: ", "ST_pik_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "ST_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ST_pik_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorW3DGoreMenu"
+{
+    Title "Gore (Wolfenstein 3D) Settings"
+    
+    Slider "Remains Count: ", "W3D_rem_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "W3D_rem_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "W3D_rem_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Pikes Count: ", "W3D_pik_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "W3D_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "W3D_pik_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorHexenGoreMenu"
+{
+    Title "Gore (Hexen) Settings"
+    
+    Slider "Hangings Count: ", "Hexen_hng_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Hexen_hng_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Hexen_hng_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorQuakeGoreMenu"
+{
+    Title "Gore (Quake) Settings"
+    
+    Slider "Hangings Count: ", "Quake_hng_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Quake_hng_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Quake_hng_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorHRGoreMenu"
+{
+    Title "Gore (Hellraiser) Settings"
+    
+    Slider "Pikes Count: ", "HR_pik_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "HR_pik_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "HR_pik_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorTEotDVegetationMenu"
+{
+    Title "Vegetation (The Economy of the Dead) Settings"
+    
+    Slider "Grass Count: ", "TEotD_veg_grass_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "TEotD_veg_grass_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "TEotD_veg_grass_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "TEotD_veg_grass_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "TEotD_veg_grass_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "TEotD_veg_grass_no_liquid", "OnOff"
+    
+    StaticText ""
+	
+    Slider "Trees Count: ", "TEotD_veg_tree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "TEotD_veg_tree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "TEotD_veg_tree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "TEotD_veg_tree_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "TEotD_veg_tree_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "TEotD_veg_tree_no_liquid", "OnOff"
+	
+	StaticText ""
+	
+	Option "Enable Autumn Mode?", "TEotD_veg_autumn_mode", "OnOff"
+}
+
+OptionMenu "DecorizatorAshesVegetationMenu"
+{
+    Title "Vegetation (Ashes 2063) Settings"
+    
+    Slider "Trees Count: ", "Ashes_veg_tree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Ashes_veg_tree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Ashes_veg_tree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Ashes_veg_tree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Ashes_veg_tree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Ashes_veg_tree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorAZVegetationMenu"
+{
+    Title "Vegetation (Auger;Zenith) Settings"
+    
+    Slider "Trees Count: ", "AZ_veg_tree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "AZ_veg_tree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "AZ_veg_tree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "AZ_veg_tree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "AZ_veg_tree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "AZ_veg_tree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorHexenVegetationMenu"
+{
+    Title "Vegetation (Hexen) Settings"
+    
+    Slider "Dead Trees Count: ", "Hexen_veg_dtree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Hexen_veg_dtree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Hexen_veg_dtree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Hexen_veg_dtree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Hexen_veg_dtree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Hexen_veg_dtree_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Swamp Trees Count: ", "Hexen_veg_stree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Hexen_veg_stree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Hexen_veg_stree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Hexen_veg_stree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Hexen_veg_stree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Hexen_veg_stree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorStrifeVegetationMenu"
+{
+    Title "Vegetation (Strife) Settings"
+    
+    Slider "Trees Count: ", "Strife_veg_tree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Strife_veg_tree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Strife_veg_tree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Strife_veg_tree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Strife_veg_tree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Strife_veg_tree_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Bushes Count: ", "Strife_veg_bush_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Strife_veg_bush_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Strife_veg_bush_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Strife_veg_bush_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Strife_veg_bush_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Strife_veg_bush_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorOSJCVegetationMenu"
+{
+    Title "Vegetation (OSJC) Settings"
+    
+    Slider "Bushes Count: ", "OSJC_veg_bush_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "OSJC_veg_bush_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "OSJC_veg_bush_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "OSJC_veg_bush_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "OSJC_veg_bush_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "OSJC_veg_bush_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorBloaxVegetationMenu"
+{
+    Title "Vegetation (Bloax) Settings"
+    
+    Slider "Hell Trees Count: ", "Bloax_veg_htree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Bloax_veg_htree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Bloax_veg_htree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Bloax_veg_htree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Bloax_veg_htree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Bloax_veg_htree_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Flesh Trees Count: ", "Bloax_veg_ftree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Bloax_veg_ftree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Bloax_veg_ftree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Bloax_veg_ftree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Bloax_veg_ftree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Bloax_veg_ftree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorDFVegetationMenu"
+{
+    Title "Vegetation (Daggerfall) Settings"
+    
+    Slider "Snowy Trees Count: ", "DF_veg_stree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "DF_veg_stree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "DF_veg_stree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "DF_veg_stree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "DF_veg_stree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "DF_veg_stree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorHexen64VegetationMenu"
+{
+    Title "Vegetation (Hexen 64) Settings"
+    
+    Slider "Autumn Trees Count: ", "Hexen64_veg_atree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Hexen64_veg_atree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Hexen64_veg_atree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Hexen64_veg_atree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Hexen64_veg_atree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Hexen64_veg_atree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorNDVegetationMenu"
+{
+    Title "Vegetation (Necrodome) Settings"
+    
+    Slider "Bushes Count: ", "ND_veg_bush_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "ND_veg_bush_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "ND_veg_bush_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "ND_veg_bush_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "ND_veg_bush_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ND_veg_bush_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Trees Count: ", "ND_veg_tree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "ND_veg_tree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "ND_veg_tree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "ND_veg_tree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "ND_veg_tree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ND_veg_tree_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Snowy Trees Count: ", "ND_veg_stree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "ND_veg_stree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "ND_veg_stree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "ND_veg_stree_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "ND_veg_stree_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ND_veg_stree_no_liquid", "OnOff"
+	
+	StaticText ""
+    
+    Slider "Palms Count: ", "ND_veg_palm_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "ND_veg_palm_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "ND_veg_palm_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "ND_veg_palm_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "ND_veg_palm_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ND_veg_palm_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorSnuffedVegetationMenu"
+{
+    Title "Vegetation (Snuffed) Settings"
+    
+    Slider "Grass Count: ", "Snuffed_veg_grass_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Snuffed_veg_grass_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Snuffed_veg_grass_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Snuffed_veg_grass_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "Snuffed_veg_grass_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "Snuffed_veg_grass_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Bushes Count: ", "Snuffed_veg_bush_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Snuffed_veg_bush_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Snuffed_veg_bush_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Snuffed_veg_bush_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Snuffed_veg_bush_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Snuffed_veg_bush_no_liquid", "OnOff"
+    
+    StaticText ""
+	
+    Slider "Trees Count: ", "Snuffed_veg_tree_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Snuffed_veg_tree_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Snuffed_veg_tree_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Snuffed_veg_tree_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "Snuffed_veg_tree_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "Snuffed_veg_tree_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorHacXFlowersMenu"
+{
+    Title "Flowers (HacX) Settings"
+    
+    Slider "Flowers Count: ", "HacX_flo_spawns", 0, 6000, 5, 0
+	Option "Spawn Location: ", "HacX_flo_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "HacX_flo_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorCTMushroomsMenu"
+{
+    Title "Mushrooms (Captain Toenail) Settings"
+    
+    Slider "Small Mushrooms Count: ", "CT_smus_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_smus_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_smus_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_smus_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_smus_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_smus_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Medium Mushrooms Count: ", "CT_mmus_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_mmus_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_mmus_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_mmus_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_mmus_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_mmus_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Big Mushrooms Count: ", "CT_bmus_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_bmus_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_bmus_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_bmus_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_bmus_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_bmus_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Giant Mushrooms Count: ", "CT_gmus_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_gmus_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_gmus_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_gmus_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_gmus_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_gmus_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorTaT2PumpkinMenu"
+{
+    Title "Halloween Pumpkins (Trick and Tear 2) Settings"
+    
+    Slider "Pumpkin Count: ", "TAT2_pum_total_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "TAT2_pum_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "TAT2_pum_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "TAT2_pum_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "TAT2_pum_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "TAT2_pum_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorOotWBottlesMenu"
+{
+    Title "Bottles (Outposts of the Wasteland) Settings"
+    
+    Slider "Bottles Count: ", "OotW_bot_spawns", 0, 6000, 5, 0
+	Option "Spawn Location: ", "OotW_bot_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "OotW_bot_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorAshesBottlesMenu"
+{
+    Title "Bottles (Ashes 2063) Settings"
+    
+    Slider "Bottles Count: ", "Ashes_bot_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Ashes_bot_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Ashes_bot_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorAshesTrashMenu"
+{
+    Title "Trash (Ashes 2063) Settings"
+    
+    Slider "Trash Count: ", "Ashes_trh_spawns", 0, 6000, 5, 0
+    Option "Spawn Location: ", "Ashes_trh_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Ashes_trh_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorHexenPotteryMenu"
+{
+    Title "Pottery (Hexen) Settings"
+    
+    Slider "Pottery Count: ", "Hexen_pot_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Hexen_pot_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Hexen_pot_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Hexen_pot_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Hexen_pot_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Hexen_pot_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorNecrodomeStoneHeadsMenu"
+{
+    Title "Stone Heads (Necrodome) Settings"
+    
+    Slider "Heads Count: ", "ND_sto_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "ND_sto_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "ND_sto_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "ND_sto_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "ND_sto_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ND_sto_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorDoomBetaHellGrowthMenu"
+{
+    Title "Hell Growth (Doom (Beta)) Settings"
+    
+    Slider "Growth Count: ", "Doom_Beta_gro_spawns", 0, 6000, 5, 0
+	Option "Randomize Scale?", "Doom_Beta_gro_enable_scale", "OnOff"
+	Slider "Minimum Scale: ", "Doom_Beta_gro_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Doom_Beta_gro_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "Doom_Beta_gro_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "Doom_Beta_gro_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorCTCactusesMenu"
+{
+    Title "Cactuses (Captain Toenail) Settings"
+    
+    Slider "Cactuses Count: ", "CT_cac_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_cac_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_cac_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_cac_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_cac_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_cac_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorCTCrystalsMenu"
+{
+    Title "Crystals (Captain Toenail) Settings"
+    
+    Slider "Floor Crystals Count: ", "CT_fcry_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_fcry_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_fcry_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_fcry_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_fcry_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_fcry_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Hanging Crystals Count: ", "CT_hcry_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_hcry_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_hcry_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_hcry_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "CT_hcry_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_hcry_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorDN3DTrashcansMenu"
+{
+    Title "Trashcans (Duke Nukem 3D) Settings"
+    
+    Slider "Trashcans Count: ", "DN3D_trc_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "DN3D_trc_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "DN3D_trc_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "DN3D_trc_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "DN3D_trc_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "DN3D_trc_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorNDJunkMenu"
+{
+    Title "Junk (Necrodome) Settings"
+    
+    Slider "Junk Count: ", "ND_jun_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "ND_jun_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "ND_jun_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "ND_jun_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "ND_jun_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "ND_jun_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorKDiZDoomRocksMenu"
+{
+    Title "Rocks (Knee-Deep in ZDoom) Settings"
+    
+    Slider "Rocks Count: ", "KDiZDoom_roc_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "KDiZDoom_roc_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "KDiZDoom_roc_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "KDiZDoom_roc_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "KDiZDoom_roc_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "KDiZDoom_roc_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorCTRocksMenu"
+{
+    Title "Rocks (Captain Toenail) Settings"
+    
+    Slider "Gray Rocks Count: ", "CT_groc_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_groc_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_groc_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_groc_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_groc_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_groc_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Brown Rocks Count: ", "CT_broc_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_broc_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_broc_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_broc_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_broc_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_broc_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Black Rocks Count: ", "CT_kroc_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "CT_kroc_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "CT_kroc_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "CT_kroc_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "CT_kroc_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "CT_kroc_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorDN3DPipesMenu"
+{
+    Title "Pipes (Duke Nukem 3D) Settings"
+    
+    Slider "Pipes Count: ", "DN3D_pip_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "DN3D_pip_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "DN3D_pip_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "DN3D_pip_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "DN3D_pip_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "DN3D_pip_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorPSXDoomChainsMenu"
+{
+    Title "Chains (PSX Doom) Settings"
+    
+    Slider "Chains Count: ", "PSXDoom_cha_spawns", 0, 6000, 5, 0
+	Option "Randomize Scale?", "PSXDoom_cha_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "PSXDoom_cha_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "PSXDoom_cha_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "PSXDoom_cha_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "PSXDoom_cha_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorDoomFireMenu"
+{
+    Title "Fire (Doom) Settings"
+    
+    Slider "Fire Count: ", "Doom_fir_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "Doom_fir_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "Doom_fir_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "Doom_fir_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "Doom_fir_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "Doom_fir_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorSOBOrnamentationMenu"
+{
+    Title "Ornamentation (Santa's Outback Bender) Settings"
+    
+    Slider "Gifts Count: ", "SOB_orn_gift_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "SOB_orn_gift_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "SOB_orn_gift_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "SOB_orn_gift_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "SOB_orn_gift_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "SOB_orn_gift_no_liquid", "OnOff"
+    
+    StaticText ""
+    
+    Slider "Balls Count: ", "SOB_orn_ball_spawns", 0, 6000, 5, 0
+    Option "Randomize Scale?", "SOB_orn_ball_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "SOB_orn_ball_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "SOB_orn_ball_max_scale", 0.1, 3.0, 0.1, 1
+	Option "Spawn Location: ", "SOB_orn_ball_spawn_mode", "DecorizatorSpawnLocation"
+	Option "Disable Spawn On Liquids?", "SOB_orn_ball_no_liquid", "OnOff"
+}
+
+OptionMenu "DecorizatorFogMenu"
+{
+    Title "Fog (zrrion the insect) Settings"
+    
+    Slider "Fog Count: ", "zti_fog_spawns", 0, 6000, 5, 0
+	Slider "Fog Transparency: ", "zti_fog_alpha", 0.1, 1.0, 0.1, 1
+    Option "Randomize Scale?", "zti_fog_enable_scale", "OnOff"
+    Slider "Minimum Scale: ", "zti_fog_min_scale", 0.1, 3.0, 0.1, 1
+    Slider "Maximum Scale: ", "zti_fog_max_scale", 0.1, 3.0, 0.1, 1
+    Option "Spawn Location: ", "zti_fog_spawn_mode", "DecorizatorSpawnLocation"
+    Option "Disable Spawn On Liquids?", "zti_fog_no_liquid", "OnOff"
+}
+
+
+AddOptionMenu "OptionsMenu"
+{
+    Submenu "Decorizator by Forrixxx", "DecorizatorMainMenu"
+}
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
